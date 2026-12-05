@@ -1,0 +1,63 @@
+{
+  "prophecy_id": "FAL-0001",
+  "prophecy_statement": "CMB 非高斯性 f_NL 约等于 -3.2；观测显著偏离即挑战该物理实现路径。",
+  "source_anchor": {
+    "path": "F:/投稿/101/物理/555/总的.md",
+    "line": 831,
+    "quote": "CMB非高斯性",
+    "source_frozen_at": "2026-06-09T20:09:30+08:00",
+    "zenodo_claim": "领域地图.md:6 声明全部内容已取得 Zenodo 公开时间戳；本仓未逐篇核验 DOI",
+    "pdf_equivalent_anchor": "DEBTED"
+  },
+  "frozen_window": {
+    "observation_window": "CMB-S4 / LiteBIRD 首次公开宇宙学数据释放",
+    "registered_at": "2026-12-05T21:07:00+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-05T21:07:00+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "|measured - predicted| / sigma_measured >= 5.0",
+    "recompute_script": "tools/threshold_recompute.py@HEAD"
+  },
+  "probe": {
+    "channel": "CMB",
+    "mission": "CMB-S4, LiteBIRD",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "mission public data release"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "deviation >= 5 sigma => FALSIFIED (death certificate)",
+    "deviation < 5 sigma => SURVIVED receipt, not proof",
+    "source withdrawal or post-hoc window switch => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261205
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T21:07:00+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "window and threshold frozen before data unblinding; source line 831"
+    },
+    {
+      "timestamp": "2026-12-05T21:07:00+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}

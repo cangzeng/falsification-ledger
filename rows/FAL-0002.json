@@ -1,0 +1,63 @@
+{
+  "prophecy_id": "FAL-0002",
+  "prophecy_statement": "原初引力波谱在 k* 约 3.2e-4 Mpc^-1 处存在振幅约 0.8% 的周期性振荡调制。",
+  "source_anchor": {
+    "path": "F:/投稿/101/物理/555/总的.md",
+    "line": 203,
+    "quote": "原初引力波 $0.8",
+    "source_frozen_at": "2026-06-09T20:09:30+08:00",
+    "zenodo_claim": "领域地图.md:6 声明全部内容已取得 Zenodo 公开时间戳；本仓未逐篇核验 DOI",
+    "pdf_equivalent_anchor": "DEBTED"
+  },
+  "frozen_window": {
+    "observation_window": "LISA / BBO 或 21cm 强度映射首次公开谱数据",
+    "registered_at": "2026-12-05T21:07:00+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-05T21:07:00+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "|measured - predicted| / sigma_measured >= 5.0",
+    "recompute_script": "tools/threshold_recompute.py@HEAD"
+  },
+  "probe": {
+    "channel": "GW",
+    "mission": "LISA, BBO, 21cm intensity mapping",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "mission public data release"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "modulation absent at >= 5 sigma => FALSIFIED",
+    "modulation within 5 sigma => SURVIVED receipt",
+    "source withdrawal or post-hoc window switch => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261205
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T21:07:00+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "window and threshold frozen before data unblinding; source line 203"
+    },
+    {
+      "timestamp": "2026-12-05T21:07:00+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "prophecy_id": "FAL-0004",
+  "prophecy_statement": "CMB 小尺度各向异性在 ell 约 2140 处出现约 -3.2% 的高斯型功率谱软化转折（NS 方程光滑性探针）。",
+  "source_anchor": {
+    "path": "F:/投稿/101/物理/555/总的.md",
+    "line": 213,
+    "quote": "NS方程光滑性",
+    "source_frozen_at": "2026-06-09T20:09:30+08:00",
+    "zenodo_claim": "领域地图.md:6 声明全部内容已取得 Zenodo 公开时间戳；本仓未逐篇核验 DOI",
+    "pdf_equivalent_anchor": "DEBTED"
+  },
+  "frozen_window": {
+    "observation_window": "CMB 小尺度功率谱，ell 约 2140",
+    "registered_at": "2026-12-05T21:07:00+08:00",
+    "data_unblinding_at": "BEFORE_2026-12-05T21:07:00+08:00",
+    "data_release_status": "DATA_SEEN"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "|measured - predicted| / sigma_measured >= 5.0",
+    "recompute_script": "tools/threshold_recompute.py@HEAD"
+  },
+  "probe": {
+    "channel": "CMB",
+    "mission": "public CMB small-scale anisotropy data",
+    "probe_status": "DATA_SEEN_POST_HOC",
+    "data_source": "already-public CMB power spectrum"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "POST_HOC",
+  "evidence_tier": "L2",
+  "post_hoc_reason": "源文档成文前 CMB 小尺度功率谱数据已公开；本行不得冒充预注册，证据级降一级。",
+  "refutation_shape": [
+    "deviation >= 5 sigma => FALSIFIED, but only as POST-HOC evidence",
+    "deviation < 5 sigma => SURVIVED receipt, no preregistration credit",
+    "post-hoc window switch discovered => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261205
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T21:07:00+08:00",
+      "event": "post_hoc_registered",
+      "actor": "registrar",
+      "note": "data already seen before registration; evidence_tier demoted to L2"
+    },
+    {
+      "timestamp": "2026-12-05T21:07:00+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}
