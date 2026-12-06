@@ -1,0 +1,66 @@
+{
+  "prophecy_id": "FAL-0006",
+  "prophecy_statement": "预言二：2027 年底前，带机器可检判词的开放式任务占开放协议任务流的比例落在百分之五至百分之四十的闭区间内。",
+  "source_anchor": {
+    "path": "sources/FAL-0006.txt",
+    "line": 1,
+    "quote": "预言二：2027 年底前",
+    "source_frozen_at": "2026-12-05T20:02:00+08:00",
+    "pdf_path": "judgment-corpus/attachments/AI判词2.pdf",
+    "pdf_sha256": "769716913b4dfa4d0858fb998a3810e5ae30db6a9a027527c5c1d5509f7b3710",
+    "pdf_page": 6,
+    "pdf_equivalent_anchor": "judgment-corpus/attachments/AI判词2.pdf@769716913b4dfa4d0858fb998a3810e5ae30db6a9a027527c5c1d5509f7b3710",
+    "note": "canonical text extracted via tools/extract_prediction_sources.py; md/txt two-path agreement"
+  },
+  "frozen_window": {
+    "observation_window": "至 2027-12-31",
+    "registered_at": "2026-12-05T20:02:00+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-05T20:02:00+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary paper-frozen threshold: 机器可检判词占比 ∈ [5%, 40%]; measurement significance: |measured - predicted| / sigma_measured >= 5.0. Paper threshold governs; 5 sigma is measurement method only.",
+    "recompute_script": "tools/threshold_recompute.py@HEAD"
+  },
+  "probe": {
+    "channel": "TASKFLOW",
+    "mission": "judgment-corpus AI判词2/3 public task-flow and judgment-service ledger",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "public task-flow settlement records / judgment-service market data"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "primary threshold miss (机器可检判词占比 ∈ [5%, 40%]) => FALSIFIED (death certificate)",
+    "primary threshold met => SURVIVED receipt, not proof of the framework",
+    "source withdrawal or post-hoc window switch => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261206
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T20:02:00+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "J2-2: window and paper threshold frozen before data; canonical source sources/FAL-0006.txt; v0.2 TASKFLOW channel"
+    },
+    {
+      "timestamp": "2026-12-05T20:02:00+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}
