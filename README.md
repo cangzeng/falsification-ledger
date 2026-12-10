@@ -2,13 +2,13 @@
 
 Preregistered empirical prophecies court. Nature is the opposing counsel. Windows and thresholds freeze before data; verdicts arrive with the telescope.
 
-## 入口：8 行，8 张卡，全部 AWAITING_DATA
+## 入口：11 行，11 张卡，全部 AWAITING_DATA
 
 机器可读清单 [`feed/falsification.json`](feed/falsification.json)：一行一张 verdict 卡，带冻结阈值、
-`recompute_script`、探测通道、观测窗口与当前 `verdict_state`。三册 185 行的全局索引见
+`recompute_script`、探测通道、观测窗口与当前 `verdict_state`；harness 自检双跑留痕，观测输入仍未解盲。三册 188 行的全局索引见
 [`feed/index.json`](feed/index.json)。
 
-> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 8 张都只能得 0。
+> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 11 张都只能得 0。
 ## 1. 本仓是什么
 
 **自然当对方律师。** 预言在数据之前登记：窗口与阈值冻结，数据落地之日即开庭之日。本仓不接“解释已有数据”的活，只接“在数据解盲之前写下的赌注”。
