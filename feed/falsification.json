@@ -33,7 +33,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0001.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0002/verdict",
@@ -67,7 +67,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0002.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0003/verdict",
@@ -101,7 +101,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0003.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0004/verdict",
@@ -135,7 +135,7 @@
         "post-hoc window switch discovered => REVERSAL"
       ],
       "read": "rows/FAL-0004.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0005/verdict",
@@ -169,7 +169,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0005.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0006/verdict",
@@ -203,7 +203,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0006.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0007/verdict",
@@ -237,7 +237,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0007.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0008/verdict",
@@ -271,7 +271,7 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0008.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0009/verdict",
@@ -305,7 +305,7 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0009.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0010/verdict",
@@ -339,7 +339,7 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0010.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     },
     {
       "card_id": "FAL-0011/verdict",
@@ -373,7 +373,7 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0011.json",
-      "residual_code": null
+      "residual_code": "NO_DATA"
     }
   ],
   "count": 11
