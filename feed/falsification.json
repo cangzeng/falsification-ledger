@@ -10,6 +10,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "|measured - predicted| / sigma_measured >= 5.0",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "CMB",
       "missions": "CMB-S4, LiteBIRD",
       "observation_window": "CMB-S4 / LiteBIRD 首次公开宇宙学数据释放",
@@ -35,6 +43,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "|measured - predicted| / sigma_measured >= 5.0",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "GW",
       "missions": "LISA, BBO, 21cm intensity mapping",
       "observation_window": "LISA / BBO 或 21cm 强度映射首次公开谱数据",
@@ -60,6 +76,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "|measured - predicted| / sigma_measured >= 5.0",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "GW",
       "missions": "LISA, BBO",
       "observation_window": "LISA / BBO 首次公开随机背景谱",
@@ -85,6 +109,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "|measured - predicted| / sigma_measured >= 5.0",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "CMB",
       "missions": "public CMB small-scale anisotropy data",
       "observation_window": "CMB 小尺度功率谱，ell 约 2140",
@@ -110,6 +142,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "primary paper-frozen threshold: 判词长度与争议率的秩相关系数为负，且绝对值超过 0.3; measurement significance: |measured - predicted| / sigma_measured >= 5.0. Paper threshold governs; 5 sigma is measurement method only.",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "TASKFLOW",
       "missions": "judgment-corpus AI判词2/3 public task-flow and judgment-service ledger",
       "observation_window": "2026Q4–2027Q2",
@@ -135,6 +175,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "primary paper-frozen threshold: 机器可检判词占比 ∈ [5%, 40%]; measurement significance: |measured - predicted| / sigma_measured >= 5.0. Paper threshold governs; 5 sigma is measurement method only.",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "TASKFLOW",
       "missions": "judgment-corpus AI判词2/3 public task-flow and judgment-service ledger",
       "observation_window": "至 2027-12-31",
@@ -160,6 +208,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "primary paper-frozen threshold: 前二集中度与争议改判率秩相关 > +0.4; measurement significance: |measured - predicted| / sigma_measured >= 5.0. Paper threshold governs; 5 sigma is measurement method only.",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "TASKFLOW",
       "missions": "judgment-corpus AI判词2/3 public task-flow and judgment-service ledger",
       "observation_window": "2027Q1–Q3",
@@ -185,6 +241,14 @@
       "threshold_sigma": 5.0,
       "threshold_definition": "primary paper-frozen threshold: 高/低聚集度改判率差 > 5pp; measurement significance: |measured - predicted| / sigma_measured >= 5.0. Paper threshold governs; 5 sigma is measurement method only.",
       "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
       "channel": "TASKFLOW",
       "missions": "judgment-corpus AI判词2/3 public task-flow and judgment-service ledger",
       "observation_window": "2027Q1–Q3",
@@ -200,7 +264,106 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0008.json"
+    },
+    {
+      "card_id": "FAL-0009/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0009",
+      "title": "预言一（F:§9.7）：鹰犬比例由零提到百分之五、其余参数不变，六个月内该生态的争议率应下降而改判率应上升。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary: dispute rate falls AND revision rate rises within six months. Five sigma is the measurement convention for booking a verdict, not the threshold.",
+      "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "TASKFLOW",
+      "missions": "public settlement / dispute records of an AI-verdict ecology",
+      "observation_window": "six calendar months from the registered intervention",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "the printed condition fails in the registered direction => FALSIFIED (death certificate)",
+        "the printed condition holds => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0009.json"
+    },
+    {
+      "card_id": "FAL-0010/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0010",
+      "title": "预言二（F:§9.7）：随机指派席位数由三提到五、份额不变，同一窗口内争议率方差应下降。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary: the variance of the dispute rate falls. Five sigma is the measurement convention for booking a verdict, not the threshold.",
+      "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "TASKFLOW",
+      "missions": "public settlement / dispute records of an AI-verdict ecology",
+      "observation_window": "one window of equal length before and after the seat change",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "the printed condition fails in the registered direction => FALSIFIED (death certificate)",
+        "the printed condition holds => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0010.json"
+    },
+    {
+      "card_id": "FAL-0011/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0011",
+      "title": "预言一（H:§9.9）：一个季度内判词覆盖率由低升高而误受率未随之下降，其后两个季度该生态争议率应上升。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary: the dispute rate rises within the following two quarters. Five sigma is the measurement convention for booking a verdict, not the threshold.",
+      "recompute_script": "tools/threshold_recompute.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "TASKFLOW",
+      "missions": "public settlement / dispute records of an AI-verdict ecology",
+      "observation_window": "one quarter of coverage movement, then two quarters of dispute observation",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "the printed condition fails in the registered direction => FALSIFIED (death certificate)",
+        "the printed condition holds => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0011.json"
     }
   ],
-  "count": 8
+  "count": 11
 }
