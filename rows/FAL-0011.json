@@ -1,0 +1,67 @@
+{
+  "prophecy_id": "FAL-0011",
+  "prophecy_statement": "预言一（H:§9.9）：一个季度内判词覆盖率由低升高而误受率未随之下降，其后两个季度该生态争议率应上升。",
+  "source_anchor": {
+    "path": "sources/FAL-0011.txt",
+    "line": 1,
+    "quote": "if the verdict coverage of an ecology rises from a low to a high level",
+    "source_frozen_at": "2026-12-10T14:33:29+08:00",
+    "pdf_path": "ai-verdicts-corpus/attachments/AI Verdicts H;  The Business Form of the Protocol Layer after Artificial Intelligence - Verdicts, Review, and Machine Settlement.pdf",
+    "pdf_sha256": "890cc235cf13ae45da699191bb35bc8ae4e734fa1aa1c2baa8f4ecbfe4d21bce",
+    "text_track": "ai-verdicts-corpus/attachments/text/AV-H.md",
+    "pdf_equivalent_anchor": "ai-verdicts-corpus/attachments/text/AV-H.md@b432d2ed23ad925135e48b5aa97496308eef8f7e:\"if the verdict coverage of an ecology rises from a low to a high level\"",
+    "pdf_page": 33,
+    "note": "canonical sentence joined from the PDF text track; pdf_page is the PDF page index, not the printed folio"
+  },
+  "frozen_window": {
+    "observation_window": "one quarter of coverage movement, then two quarters of dispute observation",
+    "registered_at": "2026-12-10T14:33:29+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-10T14:33:29+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary: the dispute rate rises within the following two quarters. Five sigma is the measurement convention for booking a verdict, not the threshold.",
+    "recompute_script": "tools/threshold_recompute.py@HEAD"
+  },
+  "probe": {
+    "channel": "TASKFLOW",
+    "mission": "public settlement / dispute records of an AI-verdict ecology",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "public task-flow settlement records"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "the printed condition fails in the registered direction => FALSIFIED (death certificate)",
+    "the printed condition holds => SURVIVED receipt, not proof of the framework",
+    "source withdrawal or a window chosen after data => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261210
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-10T14:33:29+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "H:§9.9 prediction one; the volume calls it the cheapest of the three to test."
+    },
+    {
+      "timestamp": "2026-12-10T14:33:29+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}

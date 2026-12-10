@@ -1,0 +1,67 @@
+{
+  "prophecy_id": "FAL-0010",
+  "prophecy_statement": "预言二（F:§9.7）：随机指派席位数由三提到五、份额不变，同一窗口内争议率方差应下降。",
+  "source_anchor": {
+    "path": "sources/FAL-0010.txt",
+    "line": 1,
+    "quote": "if the number of seats under random assignment is raised from three",
+    "source_frozen_at": "2026-12-10T14:33:29+08:00",
+    "pdf_path": "ai-verdicts-corpus/attachments/AI Verdicts F;  The Collusion Problem after Artificial Intelligence - Verdict Coalitions, Layered Capture, and Defences inside the Protocol.pdf",
+    "pdf_sha256": "f6808a5b9013f1db1daf5251c944380e7fa5083b35f5dadaadbf83f2f5567aa8",
+    "text_track": "ai-verdicts-corpus/attachments/text/AV-F.md",
+    "pdf_equivalent_anchor": "ai-verdicts-corpus/attachments/text/AV-F.md@b432d2ed23ad925135e48b5aa97496308eef8f7e:\"if the number of seats under random assignment is raised from three\"",
+    "pdf_page": 35,
+    "note": "canonical sentence joined from the PDF text track; pdf_page is the PDF page index, not the printed folio"
+  },
+  "frozen_window": {
+    "observation_window": "one window of equal length before and after the seat change",
+    "registered_at": "2026-12-10T14:33:29+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-10T14:33:29+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary: the variance of the dispute rate falls. Five sigma is the measurement convention for booking a verdict, not the threshold.",
+    "recompute_script": "tools/threshold_recompute.py@HEAD"
+  },
+  "probe": {
+    "channel": "TASKFLOW",
+    "mission": "public settlement / dispute records of an AI-verdict ecology",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "public task-flow settlement records"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "the printed condition fails in the registered direction => FALSIFIED (death certificate)",
+    "the printed condition holds => SURVIVED receipt, not proof of the framework",
+    "source withdrawal or a window chosen after data => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261210
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-10T14:33:29+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "F:§9.7 prediction two."
+    },
+    {
+      "timestamp": "2026-12-10T14:33:29+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}
