@@ -1,0 +1,1 @@
+Prediction two: if the number of seats under random assignment is raised from three to five with the share unchanged, then the variance of the dispute rate within the same window should fall.

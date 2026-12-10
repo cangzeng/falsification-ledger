@@ -1,0 +1,1 @@
+Prediction one: if the verdict coverage of an ecology rises from a low to a high level within a quarter while its wrongful-acceptance rate does not fall with it, the dispute rate of that ecology should rise within the following two quarters.
