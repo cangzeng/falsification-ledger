@@ -1,0 +1,67 @@
+{
+  "prophecy_id": "FAL-0012",
+  "prophecy_statement": "AS-21（D:Remark 9.6，外部账本登记 9.1）：在冻结规则 R9（紧化拓扑不变量与手征代数数一一对应）下，未来十年窗口（W9：CMB 与高能对撞）应给出不少于一条独立观测证据（X9），其中至少一条达到统计显著（Y9）；状态未跑（not_run）。",
+  "source_anchor": {
+    "path": "algebraic-stability-cosmological-structure-corpus/QUESTIONS.md",
+    "line": null,
+    "quote": "Under frozen rule R9",
+    "source_frozen_at": "2026-12-11T21:40:00+08:00",
+    "pdf_path": "algebraic-stability-cosmological-structure-corpus/attachments/Algebraic Stability and Cosmological Structure D - From Information Phase Transitions to Three Fermion Generations.pdf",
+    "pdf_sha256": "3cd06295bff25e1550e2afa9cca24a4c8298a40799c2815bce304811f2bd848b",
+    "text_track": "algebraic-stability-cosmological-structure-corpus/attachments/text/AS-D.md",
+    "pdf_equivalent_anchor": "algebraic-stability-cosmological-structure-corpus/attachments/text/AS-D.md@7161838cebb4dc892fa36a0a934e53f0df3313eb:\"Under frozen rule R9\"",
+    "pdf_page": null,
+    "note": "quote taken from the text track; pdf_page not resolved in this pass"
+  },
+  "frozen_window": {
+    "observation_window": "W9: ten years of CMB and high-energy collider data, measured from the freeze",
+    "registered_at": "2026-12-11T21:40:00+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-11T21:40:00+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary: at least one statistically significant independent observation in the W9 window; X9 counts independent evidence entries, not trials",
+    "recompute_script": "pending: no threshold recompute script for this row yet"
+  },
+  "probe": {
+    "channel": "external-literature-watch",
+    "mission": "CMB and collider results bearing on the compactification-topology to chiral-number map",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "public CMB and collider publications"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "zero independent evidence entries by the window end => FALSIFIED (death certificate)",
+    "at least one significant entry => SURVIVED receipt, not proof of the framework",
+    "rule R9 rewritten or the window moved after data => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261211
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-11T21:40:00+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "D:Remark 9.6 external ledger registration; R9 frozen, W9/X9/Y9 as printed, state not_run in the volume."
+    },
+    {
+      "timestamp": "2026-12-11T21:40:00+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}

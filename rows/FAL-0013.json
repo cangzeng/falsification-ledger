@@ -1,0 +1,67 @@
+{
+  "prophecy_id": "FAL-0013",
+  "prophecy_statement": "AS-21（D:Remark 9.5 / Question 9.1）：三代费米子数由紧化拓扑强制；可观测判据为对撞机上不出现第四代手征费米子，并对规范-物质平衡方程的整性给出可测偏离为零。状态：登记时 [Programmatic]，无数据。",
+  "source_anchor": {
+    "path": "algebraic-stability-cosmological-structure-corpus/QUESTIONS.md",
+    "line": null,
+    "quote": "Remark 9.5",
+    "source_frozen_at": "2026-12-11T21:40:00+08:00",
+    "pdf_path": "algebraic-stability-cosmological-structure-corpus/attachments/Algebraic Stability and Cosmological Structure D - From Information Phase Transitions to Three Fermion Generations.pdf",
+    "pdf_sha256": "3cd06295bff25e1550e2afa9cca24a4c8298a40799c2815bce304811f2bd848b",
+    "text_track": "algebraic-stability-cosmological-structure-corpus/attachments/text/AS-D.md",
+    "pdf_equivalent_anchor": "algebraic-stability-cosmological-structure-corpus/attachments/text/AS-D.md@7161838cebb4dc892fa36a0a934e53f0df3313eb:\"Remark 9.5\"",
+    "pdf_page": null,
+    "note": "quote taken from the text track; the criterion is marked programmatic in the volume, so this row is a bet, not a claim of the volume"
+  },
+  "frozen_window": {
+    "observation_window": "collider runs already published plus the next ten years of electroweak data",
+    "registered_at": "2026-12-11T21:40:00+08:00",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-11T21:40:00+08:00",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary: a fourth chiral generation reported at 5 sigma falsifies the topological enforcement at the registered reading; null results accumulate as weak survival",
+    "recompute_script": "pending: no threshold recompute script for this row yet"
+  },
+  "probe": {
+    "channel": "external-literature-watch",
+    "mission": "electroweak fits and direct searches for a fourth chiral generation",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "public collider and precision-electroweak publications"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "a 5-sigma fourth chiral generation => FALSIFIED (death certificate)",
+    "persistent null results => SURVIVED receipt at the registered reading, not proof of the topology",
+    "the criterion rewritten after data => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261211
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-11T21:40:00+08:00",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "D:Remark 9.5 carries the observational criterion and marks it programmatic; registering it as a bet keeps that label."
+    },
+    {
+      "timestamp": "2026-12-11T21:40:00+08:00",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}
