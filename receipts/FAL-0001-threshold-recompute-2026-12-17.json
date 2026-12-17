@@ -1,0 +1,36 @@
+{
+  "prophecy_id": "FAL-0001",
+  "slot": "threshold_recompute_receipt",
+  "pinned_command": "python tools/threshold_recompute.py --self-test",
+  "pinned_environment": "python 3.13.16 (win32, Windows 11); stdlib only; no network; no writes",
+  "expected_output": "FUZZ_ALL_OK",
+  "exit_code": 0,
+  "stdout": "FUZZ_STATE_A_MUST_PASS {\"python_pin\": \"3.13.14\", \"python_runtime\": \"3.13.16\", \"seed\": 20261205, \"sigma_reading\": 0.0, \"trace_sha256\": \"10b4db86991b6a6e465ad96e9ec4effaff64c57e17f70bef997698d7a2603acd\", \"verdict\": \"SURVIVED_RECEIPT\"}\r\nFUZZ_STATE_B_MUST_REJECT {\"python_pin\": \"3.13.14\", \"python_runtime\": \"3.13.16\", \"seed\": 20261205, \"sigma_reading\": 6.0, \"trace_sha256\": \"c4035c3e2e8bc7cf7435ea776322924d7ad6c921974eef48971ccda3f1bfbd90\", \"verdict\": \"FALSIFIED\"}\r\nFUZZ_ALL_OK\r\n",
+  "stderr": "",
+  "stdout_sha256": "05babd36bc061be0210f489ae3446e42eace74be51b09ddb61354d387e061067",
+  "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc",
+  "backend_declaration": {
+    "python": "3.13.14",
+    "seed": 20261205
+  },
+  "trace": {
+    "state_a_must_pass": {
+      "python_pin": "3.13.14",
+      "python_runtime": "3.13.16",
+      "seed": 20261205,
+      "sigma_reading": 0.0,
+      "trace_sha256": "10b4db86991b6a6e465ad96e9ec4effaff64c57e17f70bef997698d7a2603acd",
+      "verdict": "SURVIVED_RECEIPT"
+    },
+    "state_b_must_reject": {
+      "python_pin": "3.13.14",
+      "python_runtime": "3.13.16",
+      "seed": 20261205,
+      "sigma_reading": 6.0,
+      "trace_sha256": "c4035c3e2e8bc7cf7435ea776322924d7ad6c921974eef48971ccda3f1bfbd90",
+      "verdict": "FALSIFIED"
+    }
+  },
+  "note": "the script's PYTHON_PIN is 3.13.14; runtime here is 3.13.16 (python_pin field in trace stays 3.13.14 because it is a constant in the canonical trace). Two fuzz states run: must-pass sigma_reading 0.0 SURVIVED_RECEIPT; perturbed must-reject sigma_reading 6.0 FALSIFIED; last line FUZZ_ALL_OK.",
+  "agent": "david8881818 (GitHub account; no signing key)"
+}
