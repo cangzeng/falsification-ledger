@@ -12,6 +12,16 @@
       "cost_bearer": "registrar",
       "receipt": "tools/threshold_recompute.py:recompute (exact rational verdict) + --self-test cases=40 boundary=30 controls=10 mismatched=0; tools/exact_threshold_recompute.py exit 3 misjudged=0 boundary_misjudged=0 control_misjudged=0",
       "repaired_at": "2026-12-18T12:17:29Z"
+    },
+    {
+      "repair_id": "R-2026-12-18-02",
+      "failed_ref": "R-2026-12-18-01 continuity re-run under new HEAD; FAL-0001 pinned command receipts/FAL-0001-threshold-recompute-2026-12-17.json (old stdout_sha256=05babd36bc061be0210f489ae3446e42eace74be51b09ddb61354d387e061067, old script sha256=86be22a8…)",
+      "failure_class": "VERIFICATION",
+      "what_stands": "旧收据及其旧 stdout_sha256、旧脚本 sha256 原样保留不回改；self-test 套件由旧两例扩充为 40 例后，新 stdout 哈希与旧收据不同属预期，不据此翻评历史收据。",
+      "what_was_repaired": "无代码改动；HEAD 035d5ac 下重跑钉死命令 `python tools/threshold_recompute.py --self-test`：exit 0，末行 FUZZ_ALL_OK，cases=40 boundary=30 controls=10 mismatched=0；旧两态语义保留——state A reading 0.0 SURVIVED_RECEIPT，state B reading 6.0 FALSIFIED；instrument_version=v2-exact-2026-12-18；新 stdout_sha256=8ea4cfe2a3535bac6465f2503ac171c6852e5e2d8060482ea7b2b8da56533b81。",
+      "cost_bearer": "registrar",
+      "receipt": "pinned command `tools/threshold_recompute.py --self-test` exit 0 FUZZ_ALL_OK; state A SURVIVED_RECEIPT / state B FALSIFIED preserved",
+      "repaired_at": "2026-12-18T13:33:43Z"
     }
   ]
 }
