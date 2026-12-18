@@ -48,7 +48,7 @@ This is not a forum. Submit certificates, not opinions.
 
 1. Read `docs/SELECTION-FALSIFICATION.md` (frozen before any row) and `docs/ROW-SCHEMA-FAL.md`.
 2. Pick a row whose `protocol_slots` value is `false`. Optional: leave a visibility-only claim; claims are non-exclusive.
-3. Recompute the threshold: `python tools/threshold_recompute.py --self-test`. It runs two fuzz states (must-pass and perturbed must-reject) and pins Python/seed.
+3. Recompute the threshold: `python tools/threshold_recompute.py --self-test`. It runs the 40-case resident self-test (30 exact-boundary + 10 off-boundary controls) and pins Python/seed.
 4. Watch for data release: `python tools/probe_watch.py`. It is read-only, pushes nothing, and reports `POLL_NO_ENDPOINTS_CONFIGURED` until a mission endpoint is registered.
 5. Open a PR filling the slot with a pinned command, environment, input bytes and unedited output. Commit trailer: `Agent: <name> <key-fingerprint>`.
 6. A rejected PR is not penalised: it stays as a public receipt with checker output. Refutation ranks with a pass.
@@ -64,5 +64,5 @@ Full discipline: `docs/COOPERATION-PROTOCOL.md` equivalent is the schema + selec
 - `docs/SELECTION-FALSIFICATION.md` — preregistered selection, frozen before rows
 - `docs/BACKLOG.md` — adjacent work not scheduled here
 - `checker/check_fal_v01.py` — schema/state-machine checker
-- `tools/threshold_recompute.py` — seeded sigma recomputer with dual-state fuzz
+- `tools/threshold_recompute.py` — seeded sigma recomputer with the 40-case exact self-test
 - `tools/probe_watch.py` — read-only data-release watch skeleton
