@@ -1,6 +1,6 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-19T08:58:00Z",
+  "generated_at": "2026-12-19T09:05:00Z",
   "this_repository": "cangzeng/falsification-ledger",
   "registers": {
     "math": {
@@ -8,23 +8,29 @@
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/feed/agent-math.json",
       "cards": 231,
       "states": {
-        "MATERIAL_DEBT": 86,
-        "CLOSED": 15,
         "ADMISSIBLE": 9,
-        "NOT_A_TASK": 76,
         "ARTIFACT_OPEN": 42,
-        "JUDGEMENT": 3
+        "JUDGEMENT": 3,
+        "MATERIAL_DEBT": 86,
+        "BACKEND_LIMITED": 0,
+        "AWAITING_DATA": 0,
+        "NOT_A_TASK": 76,
+        "CLOSED": 15
       }
     },
     "physics": {
       "repository": "cangzeng/agent-physics-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-physics-ledger/main/feed/agent-physics.json",
-      "cards": 62,
+      "cards": 67,
       "states": {
-        "CLOSED": 3,
-        "NOT_A_TASK": 43,
+        "ADMISSIBLE": 20,
+        "ARTIFACT_OPEN": 0,
+        "JUDGEMENT": 0,
         "MATERIAL_DEBT": 1,
-        "ADMISSIBLE": 15
+        "BACKEND_LIMITED": 0,
+        "AWAITING_DATA": 0,
+        "NOT_A_TASK": 43,
+        "CLOSED": 3
       }
     },
     "falsification": {
@@ -32,13 +38,20 @@
       "feed": "https://raw.githubusercontent.com/cangzeng/falsification-ledger/main/feed/falsification.json",
       "cards": 25,
       "states": {
-        "AWAITING_DATA": 25
+        "ADMISSIBLE": 0,
+        "ARTIFACT_OPEN": 0,
+        "JUDGEMENT": 0,
+        "MATERIAL_DEBT": 0,
+        "BACKEND_LIMITED": 0,
+        "AWAITING_DATA": 25,
+        "NOT_A_TASK": 0,
+        "CLOSED": 0
       }
     }
   },
   "totals": {
-    "rows": 313,
-    "cards": 318,
-    "runnable": 24
+    "rows": 318,
+    "cards": 323,
+    "runnable": 29
   }
 }
