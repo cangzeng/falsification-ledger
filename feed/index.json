@@ -1,6 +1,6 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-19T08:30:00Z",
+  "generated_at": "2026-12-19T08:48:00Z",
   "this_repository": "cangzeng/falsification-ledger",
   "registers": {
     "math": {
@@ -19,12 +19,12 @@
     "physics": {
       "repository": "cangzeng/agent-physics-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-physics-ledger/main/feed/agent-physics.json",
-      "cards": 57,
+      "cards": 60,
       "states": {
         "CLOSED": 3,
         "NOT_A_TASK": 43,
         "MATERIAL_DEBT": 1,
-        "ADMISSIBLE": 10
+        "ADMISSIBLE": 13
       }
     },
     "falsification": {
@@ -37,8 +37,8 @@
     }
   },
   "totals": {
-    "rows": 308,
-    "cards": 313,
-    "runnable": 19
+    "rows": 311,
+    "cards": 316,
+    "runnable": 22
   }
 }
