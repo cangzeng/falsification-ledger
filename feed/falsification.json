@@ -34,7 +34,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0001.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0002/verdict",
@@ -68,7 +81,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0002.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0003/verdict",
@@ -102,7 +128,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0003.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0004/verdict",
@@ -136,7 +175,20 @@
         "post-hoc window switch discovered => REVERSAL"
       ],
       "read": "rows/FAL-0004.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0005/verdict",
@@ -170,7 +222,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0005.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0006/verdict",
@@ -204,7 +269,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0006.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0007/verdict",
@@ -238,7 +316,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0007.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0008/verdict",
@@ -272,7 +363,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0008.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0009/verdict",
@@ -306,7 +410,20 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0009.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0010/verdict",
@@ -340,7 +457,20 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0010.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0011/verdict",
@@ -374,8 +504,585 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0011.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0012/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0012",
+      "title": "AS-21（D:Remark 9.6，外部账本登记 9.1）：在冻结规则 R9（紧化拓扑不变量与手征代数数一一对应）下，未来十年窗口（W9：CMB 与高能对撞）应给出不少于一条独立观测证据（X9），其中至少一条达到统计显著（Y9）；状态未跑（not_run）。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary: at least one statistically significant independent observation in the W9 window; X9 counts independent evidence entries, not trials",
+      "recompute_script": "pending: no threshold recompute script for this row yet",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "external-literature-watch",
+      "missions": "CMB and collider results bearing on the compactification-topology to chiral-number map",
+      "observation_window": "W9: ten years of CMB and high-energy collider data, measured from the freeze",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "zero independent evidence entries by the window end => FALSIFIED (death certificate)",
+        "at least one significant entry => SURVIVED receipt, not proof of the framework",
+        "rule R9 rewritten or the window moved after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0012.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0013/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0013",
+      "title": "AS-21（D:Remark 9.5 / Question 9.1）：三代费米子数由紧化拓扑强制；可观测判据为对撞机上不出现第四代手征费米子，并对规范-物质平衡方程的整性给出可测偏离为零。状态：登记时 [Programmatic]，无数据。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary: a fourth chiral generation reported at 5 sigma falsifies the topological enforcement at the registered reading; null results accumulate as weak survival",
+      "recompute_script": "pending: no threshold recompute script for this row yet",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "external-literature-watch",
+      "missions": "electroweak fits and direct searches for a fourth chiral generation",
+      "observation_window": "collider runs already published plus the next ten years of electroweak data",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "a 5-sigma fourth chiral generation => FALSIFIED (death certificate)",
+        "persistent null results => SURVIVED receipt at the registered reading, not proof of the topology",
+        "the criterion rewritten after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0013.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0014/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0014",
+      "title": "到 2027-01-31T23:59:59Z，PHY-0048..PHY-0051 中至少 1 行状态达到 VERIFIED。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，PHY-0048..PHY-0051 中至少 1 行状态达到 VERIFIED。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; physics ledger row states at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (new_physics_verified >= 1) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0014.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0015/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0015",
+      "title": "到 2027-01-31T23:59:59Z，数学账本 leaderboard 的 total_credit 至少为 136.0。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，数学账本 leaderboard 的 total_credit 至少为 136.0。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; agent-math-ledger/data/leaderboard.json at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (leaderboard_total_credit >= 136.0) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0015.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0016/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0016",
+      "title": "到 2027-01-31T23:59:59Z，数学账本 leaderboard 中 weighted_credit > 0 的行为者至少 4 个。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，数学账本 leaderboard 中 weighted_credit > 0 的行为者至少 4 个。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; agent-math-ledger/data/leaderboard.json at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (leaderboard_positive_actors >= 4) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0016.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0017/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0017",
+      "title": "到 2027-01-31T23:59:59Z，数学账本非外部 ARTIFACT_OPEN 卡数至多 39。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，数学账本非外部 ARTIFACT_OPEN 卡数至多 39。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; agent-math-ledger/tasks.json at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (math_artifact_open <= 39) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0017.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0018/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0018",
+      "title": "到 2027-01-31T23:59:59Z，物理账本 feed 中 state=ADMISSIBLE 的卡至少 6 张。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，物理账本 feed 中 state=ADMISSIBLE 的卡至少 6 张。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; physics feed cards at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (physics_admissible >= 6) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0018.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0019/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0019",
+      "title": "到 2027-01-31T23:59:59Z，物理账本 checker 的 EXTERNAL DEMAND TOTAL 至少 16.0。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，物理账本 checker 的 EXTERNAL DEMAND TOTAL 至少 16.0。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; physics checker scoreboard at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (physics_external_demand >= 16.0) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0019.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0020/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0020",
+      "title": "到 2027-01-31T23:59:59Z，物理账本 state=VERIFIED 的行至少 5 行。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，物理账本 state=VERIFIED 的行至少 5 行。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; physics rows certificate_status.state at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (physics_verified_total >= 5) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0020.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0021/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0021",
+      "title": "到 2027-01-31T23:59:59Z，证伪账本行数至少 30 行。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，证伪账本行数至少 30 行。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; falsification rows/*.json count at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (falsification_rows >= 30) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0021.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0022/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0022",
+      "title": "到 2027-01-31T23:59:59Z，数学账本工单数至少 220。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，数学账本工单数至少 220。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-01-31T23:59:59Z; agent-math-ledger/data/work-orders.json at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (math_work_orders >= 220) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0022.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0023/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0023",
+      "title": "到 2027-02-15T23:59:59Z，证伪账本中至少 1 行处于终态（SURVIVED 或 FALSIFIED）。",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: 到 2027-02-15T23:59:59Z，证伪账本中至少 1 行处于终态（SURVIVED 或 FALSIFIED）。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+      "recompute_script": "tools/ledger_probe.py@HEAD",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "LEDGER-INTERNAL",
+      "missions": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+      "observation_window": "deadline 2027-02-15T23:59:59Z; falsification verdict_state terminal count at deadline",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "at the deadline the metric fails the registered predicate (falsification_terminal >= 1) => FALSIFIED (death certificate)",
+        "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+        "source withdrawal or a deadline/window chosen after data => REVERSAL"
+      ],
+      "read": "rows/FAL-0023.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 11
+  "count": 23
 }

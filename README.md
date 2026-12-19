@@ -2,13 +2,20 @@
 
 Preregistered empirical prophecies court. Nature is the opposing counsel. Windows and thresholds freeze before data; verdicts arrive with the telescope.
 
-## 入口：11 行，11 张卡，全部 AWAITING_DATA
+## 入口：23 行，23 张卡，全部 AWAITING_DATA
 
 机器可读清单 [`feed/falsification.json`](feed/falsification.json)：一行一张 verdict 卡，带冻结阈值、
-`recompute_script`、探测通道、观测窗口与当前 `verdict_state`；harness 自检双跑留痕，观测输入仍未解盲。三册 188 行的全局索引见
+`recompute_script`、探测通道、观测窗口与当前 `verdict_state`；harness 自检双跑留痕，观测输入仍未解盲。三册全局索引见
 [`feed/index.json`](feed/index.json)。
 
-> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 11 张都只能得 0。
+其中 `FAL-0001..FAL-0013` 走外井通道（CMB/21cm/GW/TASKFLOW 与文本跟踪），
+`FAL-0014..FAL-0023` 是 2026-12-19 新登记的 `LEDGER-INTERNAL` 内审预言支线：
+10 条二元谓词由 `tools/ledger_probe.py` 读三册状态、按写死的截止日判决，
+选货标准见 `docs/SELECTION-FAL-INTERNAL-2026-12-19.md`（2026-12-19T06:00:00Z 冻结，先于行文件）。
+登记命令：`python tools/fal_register.py data/internal-predictions-2026-12-19.json`。
+新检查器：`python checker/check_fal_v03.py`（`--poison` 应被拒）。
+
+> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 23 张都只能得 0。
 ## 1. 本仓是什么
 
 **自然当对方律师。** 预言在数据之前登记：窗口与阈值冻结，数据落地之日即开庭之日。本仓不接“解释已有数据”的活，只接“在数据解盲之前写下的赌注”。
