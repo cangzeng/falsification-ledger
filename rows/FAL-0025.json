@@ -1,0 +1,78 @@
+{
+  "prophecy_id": "FAL-0025",
+  "prophecy_statement": "By 2026-12-31T23:59:59Z, a verified fresh ASIN-HHC public snapshot has asin_hhc_head_seq >= 832. Baseline head_seq at registration (2026-12-19) is 824; this is the liveness control for the concurrent footprint-absence row.",
+  "source_anchor": {
+    "path": "sources/EXTERNAL-ASSERTIONS-2026-12-19.md",
+    "line": 8,
+    "quote": "EA-2026-12-19-02",
+    "source_frozen_at": "2026-12-19T08:30:00Z",
+    "pdf_equivalent_anchor": "sources/EXTERNAL-ASSERTIONS-2026-12-19.md@local-2026-12-19:\"EA-2026-12-19-02\"",
+    "source_sha256": "390356fe7860e530c512a30ef6dd2305f5b955ae9254a090b81c185e71582673",
+    "note": "external evidence-pack watch; frozen assertion clause; public snapshot required at deadline"
+  },
+  "frozen_window": {
+    "observation_window": "deadline 2026-12-31T23:59:59Z; fresh verified ASIN-HHC snapshot at deadline (probe self-check must pass)",
+    "deadline": "2026-12-31T23:59:59Z",
+    "registered_at": "2026-12-19T08:30:00Z",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-19T08:30:00Z",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary binary predicate: By 2026-12-31T23:59:59Z, a verified fresh ASIN-HHC public snapshot has asin_hhc_head_seq >= 832. Baseline head_seq at registration (2026-12-19) is 824; this is the liveness control for the concurrent footprint-absence row. | five sigma is the court booking convention, not the threshold; tools/asin_hhc_probe.py@HEAD computes the metric from a verified public snapshot.",
+    "recompute_script": "tools/asin_hhc_probe.py@HEAD"
+  },
+  "probe": {
+    "channel": "external-evidence-watch",
+    "mission": "ASIN-HHC external evidence-pack liveness control for the footprint watch",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "https://asin-hhc.org/ledger/head + /ledger (public read-only)",
+    "metric": "asin_hhc_head_seq",
+    "comparator": ">=",
+    "target": 832,
+    "registered_baseline": 824,
+    "evaluator": "tools/asin_hhc_probe.py@HEAD",
+    "evidence_package": {
+      "case_id": "ASIN-HHC-QUEST-004-2026-12-13",
+      "repository": "cangzeng/judgment-factory",
+      "commit": "6eb6e11",
+      "evidence_pack": "cases/ASIN-HHC-QUEST-004-2026-12-13/EVIDENCE-2026-12-13/MANIFEST.txt",
+      "evidence_pack_sha256": "76150788b11df973ee4433100556dff1ac2d1f4778af83aa52b69d9d7bb764ff",
+      "note": "frozen evidence pack; MANIFEST sha256 above; base snapshot verified by tools/asin_hhc_probe.py at registration: head_seq=824, entries=824, modern_hash_ok=809, legacy_v0=15, footprint_count=0 (head exported_at_utc 2026-12-18T04:17:29Z)"
+    }
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "at the deadline a verified fresh snapshot fails the registered predicate (asin_hhc_head_seq >= 832) => FALSIFIED (death certificate)",
+    "at the deadline a verified fresh snapshot satisfies the predicate => SURVIVED receipt, not proof of the external claim",
+    "a snapshot that fails the probe self-check, or a deadline/window chosen after data => NO CERTIFICATE / REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.16",
+    "seed": 20261219
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-19T08:30:00Z",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "external evidence-pack assertion; baseline recorded at registration: 824; package ASIN-HHC-QUEST-004-2026-12-13"
+    },
+    {
+      "timestamp": "2026-12-19T08:30:00Z",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}

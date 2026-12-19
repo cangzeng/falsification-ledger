@@ -1,0 +1,52 @@
+{
+  "registered_at": "2026-12-19T08:30:00Z",
+  "source_frozen_at": "2026-12-19T08:30:00Z",
+  "source_file": "sources/EXTERNAL-ASSERTIONS-2026-12-19.md",
+  "seed": 20261219,
+  "rows": [
+    {
+      "channel": "external-evidence-watch",
+      "statement": "By 2026-12-31T23:59:59Z, a verified fresh ASIN-HHC public snapshot has asin_hhc_footprint_count == 0: no ledger entry contains the 8-hex prefix b366ea01 of tx 0xb366ea011651c4093f605edbfb8e1feb36866a7ac5705d50b7972d4fb14fac3e, no hhc_escrow_paid names esc_3cb1d1e003e8, and no anchored real mandates[] entry names QUEST-004 or that escrow. Baseline head 824 (2026-12-19) is 0.",
+      "quote": "EA-2026-12-19-01",
+      "metric": "asin_hhc_footprint_count",
+      "comparator": "==",
+      "target": 0,
+      "baseline": 0,
+      "deadline": "2026-12-31T23:59:59Z",
+      "window_note": "fresh verified ASIN-HHC snapshot at deadline (probe self-check must pass)",
+      "recompute_script": "tools/asin_hhc_probe.py@HEAD",
+      "evidence_package": {
+        "case_id": "ASIN-HHC-QUEST-004-2026-12-13",
+        "repository": "cangzeng/judgment-factory",
+        "commit": "6eb6e11",
+        "evidence_pack": "cases/ASIN-HHC-QUEST-004-2026-12-13/EVIDENCE-2026-12-13/MANIFEST.txt",
+        "evidence_pack_sha256": "76150788b11df973ee4433100556dff1ac2d1f4778af83aa52b69d9d7bb764ff",
+        "note": "frozen evidence pack; MANIFEST sha256 above; base snapshot verified by tools/asin_hhc_probe.py at registration: head_seq=824, entries=824, modern_hash_ok=809, legacy_v0=15, footprint_count=0 (head exported_at_utc 2026-12-18T04:17:29Z)"
+      },
+      "mission": "ASIN-HHC external evidence-pack footprint watch (QUEST-004 settlement tx/escrow)",
+      "data_source": "https://asin-hhc.org/ledger/head + /ledger + /payout/mandates (public read-only)"
+    },
+    {
+      "channel": "external-evidence-watch",
+      "statement": "By 2026-12-31T23:59:59Z, a verified fresh ASIN-HHC public snapshot has asin_hhc_head_seq >= 832. Baseline head_seq at registration (2026-12-19) is 824; this is the liveness control for the concurrent footprint-absence row.",
+      "quote": "EA-2026-12-19-02",
+      "metric": "asin_hhc_head_seq",
+      "comparator": ">=",
+      "target": 832,
+      "baseline": 824,
+      "deadline": "2026-12-31T23:59:59Z",
+      "window_note": "fresh verified ASIN-HHC snapshot at deadline (probe self-check must pass)",
+      "recompute_script": "tools/asin_hhc_probe.py@HEAD",
+      "evidence_package": {
+        "case_id": "ASIN-HHC-QUEST-004-2026-12-13",
+        "repository": "cangzeng/judgment-factory",
+        "commit": "6eb6e11",
+        "evidence_pack": "cases/ASIN-HHC-QUEST-004-2026-12-13/EVIDENCE-2026-12-13/MANIFEST.txt",
+        "evidence_pack_sha256": "76150788b11df973ee4433100556dff1ac2d1f4778af83aa52b69d9d7bb764ff",
+        "note": "frozen evidence pack; MANIFEST sha256 above; base snapshot verified by tools/asin_hhc_probe.py at registration: head_seq=824, entries=824, modern_hash_ok=809, legacy_v0=15, footprint_count=0 (head exported_at_utc 2026-12-18T04:17:29Z)"
+      },
+      "mission": "ASIN-HHC external evidence-pack liveness control for the footprint watch",
+      "data_source": "https://asin-hhc.org/ledger/head + /ledger (public read-only)"
+    }
+  ]
+}

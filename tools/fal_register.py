@@ -57,6 +57,51 @@ def main():
         n += 1
         sentinel = 'FUTURE_UNOBSERVED_AS_OF_' + reg_at
         obs = 'deadline ' + item['deadline'] + '; ' + item.get('window_note', 'ledger snapshot at deadline')
+        channel = item.get('channel', 'LEDGER-INTERNAL')
+        if channel == 'LEDGER-INTERNAL':
+            recompute_script = 'tools/ledger_probe.py@HEAD'
+            threshold_def = ('primary binary predicate: ' + item['statement']
+                             + ' | five sigma is the court booking convention, not the threshold; '
+                             + 'tools/ledger_probe.py computes the metric.')
+            probe_extra = {'evaluator': recompute_script}
+            mission = 'falsification-ledger internal audit (self-prediction over sibling ledger state)'
+            data_source = ('local ledger snapshots at deadline: agent-math-ledger / '
+                           'agent-physics-ledger / falsification-ledger')
+            source_note = 'internal-audit self-prediction; local frozen source file'
+            refutation_shape = [
+                'at the deadline the metric fails the registered predicate (%s %s %s) => FALSIFIED (death certificate)'
+                % (item['metric'], item['comparator'], item['target']),
+                'at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework',
+                'source withdrawal or a deadline/window chosen after data => REVERSAL',
+            ]
+            history_note = ('internal ledger self-prediction; baseline metric recorded at registration: %s'
+                            % (item.get('baseline'),))
+        elif channel == 'external-evidence-watch':
+            recompute_script = item.get('recompute_script', '')
+            if not (str(recompute_script).startswith('tools/') and str(recompute_script).endswith('@HEAD')):
+                sys.exit('external-evidence-watch requires recompute_script pinned as tools/<probe>.py@HEAD')
+            if not item.get('evidence_package'):
+                sys.exit('external-evidence-watch requires evidence_package provenance')
+            threshold_def = ('primary binary predicate: ' + item['statement']
+                             + ' | five sigma is the court booking convention, not the threshold; '
+                             + str(recompute_script) + ' computes the metric from a verified public snapshot.')
+            probe_extra = {
+                'evaluator': recompute_script,
+                'evidence_package': item['evidence_package'],
+            }
+            mission = item.get('mission', 'external evidence-pack assertion watch (public snapshot at deadline)')
+            data_source = item.get('data_source', 'public external endpoint snapshot at deadline')
+            source_note = 'external evidence-pack watch; frozen assertion clause; public snapshot required at deadline'
+            refutation_shape = [
+                'at the deadline a verified fresh snapshot fails the registered predicate (%s %s %s) => FALSIFIED (death certificate)'
+                % (item['metric'], item['comparator'], item['target']),
+                'at the deadline a verified fresh snapshot satisfies the predicate => SURVIVED receipt, not proof of the external claim',
+                'a snapshot that fails the probe self-check, or a deadline/window chosen after data => NO CERTIFICATE / REVERSAL',
+            ]
+            history_note = ('external evidence-pack assertion; baseline recorded at registration: %s; package %s'
+                            % (item.get('baseline'), item['evidence_package'].get('case_id', 'unknown')))
+        else:
+            sys.exit('unsupported channel in spec: ' + repr(channel))
         row = {
             'prophecy_id': rid,
             'prophecy_statement': item['statement'],
@@ -67,7 +112,7 @@ def main():
                 'source_frozen_at': spec.get('source_frozen_at', reg_at),
                 'pdf_equivalent_anchor': src_rel + '@local-2026-12-19:"' + quote + '"',
                 'source_sha256': src_sha,
-                'note': 'internal-audit self-prediction; local frozen source file',
+                'note': source_note,
             },
             'frozen_window': {
                 'observation_window': obs,
@@ -78,32 +123,25 @@ def main():
             },
             'threshold': {
                 'sigma_threshold': 5.0,
-                'definition': 'primary binary predicate: ' + item['statement']
-                              + ' | five sigma is the court booking convention, not the threshold; '
-                              + 'tools/ledger_probe.py computes the metric.',
-                'recompute_script': 'tools/ledger_probe.py@HEAD',
+                'definition': threshold_def,
+                'recompute_script': recompute_script,
             },
             'probe': {
-                'channel': 'LEDGER-INTERNAL',
-                'mission': 'falsification-ledger internal audit (self-prediction over sibling ledger state)',
+                'channel': channel,
+                'mission': mission,
                 'probe_status': 'AWAITING_DATA',
-                'data_source': 'local ledger snapshots at deadline: agent-math-ledger / agent-physics-ledger / falsification-ledger',
+                'data_source': data_source,
                 'metric': item['metric'],
                 'comparator': item['comparator'],
                 'target': item['target'],
                 'registered_baseline': item.get('baseline'),
-                'evaluator': 'tools/ledger_probe.py@HEAD',
+                **probe_extra,
             },
             'verdict_state': 'AWAITING_DATA',
             'registration_class': 'PREREGISTERED',
             'evidence_tier': 'L1',
             'post_hoc_reason': '',
-            'refutation_shape': [
-                'at the deadline the metric fails the registered predicate (%s %s %s) => FALSIFIED (death certificate)'
-                % (item['metric'], item['comparator'], item['target']),
-                'at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework',
-                'source withdrawal or a deadline/window chosen after data => REVERSAL',
-            ],
+            'refutation_shape': refutation_shape,
             'backend_declaration': {'python': '3.13.16', 'seed': int(spec.get('seed', 20261219))},
             'protocol_slots': {
                 'threshold_recompute_receipt': False,
@@ -113,8 +151,7 @@ def main():
             },
             'history': [
                 {'timestamp': reg_at, 'event': 'preregistered', 'actor': 'registrar',
-                 'note': 'internal ledger self-prediction; baseline metric recorded at registration: %s'
-                         % (item.get('baseline'),)},
+                 'note': history_note},
                 {'timestamp': reg_at, 'event': 'state_transition', 'from': 'PREREGISTERED',
                  'to': 'AWAITING_DATA', 'actor': 'registrar'},
             ],

@@ -2,7 +2,7 @@
 
 Preregistered empirical prophecies court. Nature is the opposing counsel. Windows and thresholds freeze before data; verdicts arrive with the telescope.
 
-## 入口：23 行，23 张卡，全部 AWAITING_DATA
+## 入口：25 行，25 张卡，全部 AWAITING_DATA
 
 机器可读清单 [`feed/falsification.json`](feed/falsification.json)：一行一张 verdict 卡，带冻结阈值、
 `recompute_script`、探测通道、观测窗口与当前 `verdict_state`；harness 自检双跑留痕，观测输入仍未解盲。三册全局索引见
@@ -13,9 +13,14 @@ Preregistered empirical prophecies court. Nature is the opposing counsel. Window
 10 条二元谓词由 `tools/ledger_probe.py` 读三册状态、按写死的截止日判决，
 选货标准见 `docs/SELECTION-FAL-INTERNAL-2026-12-19.md`（2026-12-19T06:00:00Z 冻结，先于行文件）。
 登记命令：`python tools/fal_register.py data/internal-predictions-2026-12-19.json`。
-新检查器：`python checker/check_fal_v03.py`（`--poison` 应被拒）。
+`FAL-0024..FAL-0025` 是同日登记的 `external-evidence-watch` 外证观察支线：
+源自 judgment-factory `ASIN-HHC-QUEST-004-2026-12-13` 冻结取证包，观察器 `tools/asin_hhc_probe.py` 在
+截止日对公开账本新快照计算 `asin_hhc_footprint_count` 与 `asin_hhc_head_seq`；
+标准见 `docs/SELECTION-FAL-EXTERNAL-EVIDENCE-2026-12-19.md`，登记 spec `data/external-assertions-2026-12-19.json`。
+当前 (2026-12-19) 基线快照：head_seq=824，entries=824，footprint_count=0，probe self-check 通过。
+最新检查器：`python checker/check_fal_v04.py`（`--poison` 应被拒）；v0.3 仍保留兼容。
 
-> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 23 张都只能得 0。
+> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 25 张都只能得 0。
 ## 1. 本仓是什么
 
 **自然当对方律师。** 预言在数据之前登记：窗口与阈值冻结，数据落地之日即开庭之日。本仓不接“解释已有数据”的活，只接“在数据解盲之前写下的赌注”。
