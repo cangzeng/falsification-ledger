@@ -47,6 +47,9 @@ def metric_math(mroot):
     total_credit = float(lb.get('total_credit') or 0.0)
     positive_actors = sum(1 for r in (lb.get('rows') or [])
                           if float(r.get('weighted_credit') or 0.0) > 0.0)
+    rows_closed_total = sum(int(r.get('rows_closed') or 0) for r in (lb.get('rows') or []))
+    reproductions_total = sum(int(r.get('reproductions') or 0) for r in (lb.get('rows') or []))
+    tasks_admissible = sum(1 for c in cards if c.get('status') == 'ADMISSIBLE')
 
     work_orders = 0
     try:
@@ -57,6 +60,9 @@ def metric_math(mroot):
     return {
         'leaderboard_total_credit': total_credit,
         'leaderboard_positive_actors': positive_actors,
+        'leaderboard_rows_closed_total': rows_closed_total,
+        'leaderboard_reproductions_total': reproductions_total,
+        'math_tasks_admissible': tasks_admissible,
         'math_artifact_open': artifact_open,
         'math_work_orders': work_orders,
     }
@@ -91,6 +97,7 @@ def metric_physics(proot, mroot):
     except Exception:
         pass
     return {
+        'physics_rows_total': len(rows),
         'new_physics_verified': new_verified,
         'physics_verified_total': verified_total,
         'physics_admissible': admissible,

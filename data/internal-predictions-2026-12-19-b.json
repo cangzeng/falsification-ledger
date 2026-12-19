@@ -1,0 +1,108 @@
+{
+ "registered_at": "2026-12-19T09:20:00Z",
+ "source_frozen_at": "2026-12-19T09:15:00Z",
+ "source_file": "sources/INTERNAL-PREDICTIONS-2026-12-19-B.md",
+ "seed": 20261219,
+ "rows": [
+  {
+   "statement": "到 2026-12-31T23:59:59Z，数学账本 leaderboard 的 total_credit 至少为 150.0。",
+   "quote": "IP-2026-12-19-B-01",
+   "metric": "leaderboard_total_credit",
+   "comparator": ">=",
+   "target": 150.0,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 128.0,
+   "window_note": "agent-math-ledger/data/leaderboard.json at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，数学账本 leaderboard 中 weighted_credit > 0 的行为者至少 3 个。",
+   "quote": "IP-2026-12-19-B-02",
+   "metric": "leaderboard_positive_actors",
+   "comparator": ">=",
+   "target": 3,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 2,
+   "window_note": "agent-math-ledger/data/leaderboard.json at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，数学账本 leaderboard 的 rows_closed 合计至少 20。",
+   "quote": "IP-2026-12-19-B-03",
+   "metric": "leaderboard_rows_closed_total",
+   "comparator": ">=",
+   "target": 20,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 15,
+   "window_note": "agent-math-ledger/data/leaderboard.json rows_closed sum at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，数学账本 leaderboard 的 reproductions 合计至少 8。",
+   "quote": "IP-2026-12-19-B-04",
+   "metric": "leaderboard_reproductions_total",
+   "comparator": ">=",
+   "target": 8,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 4,
+   "window_note": "agent-math-ledger/data/leaderboard.json reproductions sum at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，数学账本 tasks.json 中 status=ADMISSIBLE 的卡至少 10 张。",
+   "quote": "IP-2026-12-19-B-05",
+   "metric": "math_tasks_admissible",
+   "comparator": ">=",
+   "target": 10,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 9,
+   "window_note": "agent-math-ledger/tasks.json at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，数学账本工单数至少 215。",
+   "quote": "IP-2026-12-19-B-06",
+   "metric": "math_work_orders",
+   "comparator": ">=",
+   "target": 215,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 208,
+   "window_note": "agent-math-ledger/data/work-orders.json at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，物理账本 rows/ 目录中的行数至少 80。",
+   "quote": "IP-2026-12-19-B-07",
+   "metric": "physics_rows_total",
+   "comparator": ">=",
+   "target": 80,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 75,
+   "window_note": "agent-physics-ledger/rows/*.json count at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，物理账本 feed 中 state=ADMISSIBLE 的卡至少 30 张。",
+   "quote": "IP-2026-12-19-B-08",
+   "metric": "physics_admissible",
+   "comparator": ">=",
+   "target": 30,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 28,
+   "window_note": "physics feed cards at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，证伪账本中至少 1 行处于终态（SURVIVED 或 FALSIFIED）。",
+   "quote": "IP-2026-12-19-B-09",
+   "metric": "falsification_terminal",
+   "comparator": ">=",
+   "target": 1,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 0,
+   "window_note": "falsification verdict_state terminal count at deadline"
+  },
+  {
+   "statement": "到 2026-12-31T23:59:59Z，证伪账本 rows/ 目录中的行数至少 40。",
+   "quote": "IP-2026-12-19-B-10",
+   "metric": "falsification_rows",
+   "comparator": ">=",
+   "target": 40,
+   "deadline": "2026-12-31T23:59:59Z",
+   "baseline": 25,
+   "window_note": "falsification rows/*.json count at deadline"
+  }
+ ]
+}

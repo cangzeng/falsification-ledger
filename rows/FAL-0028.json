@@ -1,0 +1,70 @@
+{
+  "prophecy_id": "FAL-0028",
+  "prophecy_statement": "到 2026-12-31T23:59:59Z，数学账本 leaderboard 的 rows_closed 合计至少 20。",
+  "source_anchor": {
+    "path": "sources/INTERNAL-PREDICTIONS-2026-12-19-B.md",
+    "line": 6,
+    "quote": "IP-2026-12-19-B-03",
+    "source_frozen_at": "2026-12-19T09:15:00Z",
+    "pdf_equivalent_anchor": "sources/INTERNAL-PREDICTIONS-2026-12-19-B.md@local-2026-12-19:\"IP-2026-12-19-B-03\"",
+    "source_sha256": "0496880a37a0640569ee1e1b875fb46fdd76a79c203805717ac27bd7d03f4c08",
+    "note": "internal-audit self-prediction; local frozen source file"
+  },
+  "frozen_window": {
+    "observation_window": "deadline 2026-12-31T23:59:59Z; agent-math-ledger/data/leaderboard.json rows_closed sum at deadline",
+    "deadline": "2026-12-31T23:59:59Z",
+    "registered_at": "2026-12-19T09:20:00Z",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-19T09:20:00Z",
+    "data_release_status": "AWAITING_DATA"
+  },
+  "threshold": {
+    "sigma_threshold": 5.0,
+    "definition": "primary binary predicate: 到 2026-12-31T23:59:59Z，数学账本 leaderboard 的 rows_closed 合计至少 20。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+    "recompute_script": "tools/ledger_probe.py@HEAD"
+  },
+  "probe": {
+    "channel": "LEDGER-INTERNAL",
+    "mission": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+    "probe_status": "AWAITING_DATA",
+    "data_source": "local ledger snapshots at deadline: agent-math-ledger / agent-physics-ledger / falsification-ledger",
+    "metric": "leaderboard_rows_closed_total",
+    "comparator": ">=",
+    "target": 20,
+    "registered_baseline": 15,
+    "evaluator": "tools/ledger_probe.py@HEAD"
+  },
+  "verdict_state": "AWAITING_DATA",
+  "registration_class": "PREREGISTERED",
+  "evidence_tier": "L1",
+  "post_hoc_reason": "",
+  "refutation_shape": [
+    "at the deadline the metric fails the registered predicate (leaderboard_rows_closed_total >= 20) => FALSIFIED (death certificate)",
+    "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+    "source withdrawal or a deadline/window chosen after data => REVERSAL"
+  ],
+  "backend_declaration": {
+    "python": "3.13.16",
+    "seed": 20261219
+  },
+  "protocol_slots": {
+    "threshold_recompute_receipt": false,
+    "probe_watch": false,
+    "external_recompute": false,
+    "pdf_equivalent_anchor": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-19T09:20:00Z",
+      "event": "preregistered",
+      "actor": "registrar",
+      "note": "internal ledger self-prediction; baseline metric recorded at registration: 15"
+    },
+    {
+      "timestamp": "2026-12-19T09:20:00Z",
+      "event": "state_transition",
+      "from": "PREREGISTERED",
+      "to": "AWAITING_DATA",
+      "actor": "registrar"
+    }
+  ]
+}
