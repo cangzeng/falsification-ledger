@@ -68,6 +68,16 @@
       "receipt": "receipts/FAL-0001-threshold-recompute-2026-12-17.json",
       "stdout_sha256": "05babd36bc061be0210f489ae3446e42eace74be51b09ddb61354d387e061067",
       "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+    },
+    {
+      "timestamp": "2026-12-19T04:45:00Z",
+      "event": "threshold_recompute_receipt_refresh",
+      "actor": "david8881818",
+      "slot": "threshold_recompute_receipt",
+      "note": "Current main tools/threshold_recompute.py is v2-exact-2026-12-18 (script sha 0f674246...), whereas the 2026-12-17 receipt pinned v1 (script sha 86be22a8...). Re-ran pinned command: exit 0, 40 exact-rational cases (30 boundary, 10 controls) mismatched=0, FUZZ_ALL_OK; new receipt pins current script without deleting the historical receipt.",
+      "receipt": "receipts/FAL-0001-threshold-recompute-2026-12-19.json",
+      "stdout_sha256": "57cf6e7dd7329ab4490de9c352d21aa704c8e669e101c3934f334ca105aff4d7",
+      "script_sha256": "0f674246725c44c2aed72ef5dfce3a6ea6064765d55a98f21663663fda5c49b0"
     }
   ]
 }
