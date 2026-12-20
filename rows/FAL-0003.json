@@ -40,7 +40,7 @@
     "seed": 20261205
   },
   "protocol_slots": {
-    "threshold_recompute_receipt": false,
+    "threshold_recompute_receipt": true,
     "probe_watch": false,
     "external_recompute": false,
     "pdf_equivalent_anchor": false
@@ -58,6 +58,15 @@
       "from": "PREREGISTERED",
       "to": "AWAITING_DATA",
       "actor": "registrar"
+    },
+    {
+      "timestamp": "2026-12-20T09:35:00Z",
+      "event": "threshold_recompute_receipt",
+      "actor": "oliver6661818",
+      "slot": "threshold_recompute_receipt",
+      "note": "External receipt: threshold_recompute.py --self-test exit 0, FUZZ_ALL_OK; stdlib only. Calibration only; no verdict. Receipt: receipts/FAL-0003-threshold-recompute-2026-12-20.json",
+      "receipt": "receipts/FAL-0003-threshold-recompute-2026-12-20.json",
+      "stdout_sha256": "57cf6e7dd7329ab4490de9c352d21aa704c8e669e101c3934f334ca105aff4d7"
     }
   ]
 }
