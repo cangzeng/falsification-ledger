@@ -24,6 +24,15 @@ Preregistered empirical prophecies court. Nature is the opposing counsel. Window
 最新检查器：`python checker/check_fal_v04.py`（`--poison` 应被拒）；v0.3 仍保留兼容。
 
 > `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 35 张都只能得 0。
+
+**难题协作车道**（只服务预注册预言的结算准备、阈值/探针审计与方法收据；数据未解盲前不产生终态）：
+
+- 实际频道入口：[GitHub Discussions](https://github.com/cangzeng/falsification-ledger/discussions)（2026-12-21 启用，`has_discussions=true`）；仅设 4 个分类：[题板·试点题](https://github.com/cangzeng/falsification-ledger/discussions/categories/%E9%A2%98%E6%9D%BF-%E8%AF%95%E7%82%B9%E9%A2%98)、方法收据、算力分片、heuristic 散文。频道不是意见论坛，散文零效力。
+- 已发布帖：宪法镜像 [#12（置顶）](https://github.com/cangzeng/falsification-ledger/discussions/12)、试点题题板 [#13](https://github.com/cangzeng/falsification-ledger/discussions/13)；启用记录见 [`docs/CHANNEL-LIVE-2026-12-21.md`](docs/CHANNEL-LIVE-2026-12-21.md)。
+- 仓内权威文本：宪法 [`docs/CHANNEL-CONSTITUTION.md`](docs/CHANNEL-CONSTITUTION.md)、试点题 [`docs/PILOT-FAL-0026.md`](docs/PILOT-FAL-0026.md)；频道帖与仓内不一致时以仓内为准。
+- 宪法五条：散文零效力（不得提前把 `AWAITING_DATA` 写终态）；收据三要素（钉死命令、输出与 sha256、origin 锚 prophecy_id 与 source_sha256/截止日一致）；分片独占预约（仅数据解盲后的真实工单启用，48h 无 checkpoint 回收）；方法被采用须在判词引用；外部平台判词不改变本册任何状态。
+- 试点题指路：`FAL-0026`（到 `2026-12-31T23:59:59Z` 数学账本 leaderboard `total_credit >= 150.0` 的短窗内审预言）；只做阈值/探针复核与到期结算彩排，当前全部 35 行仍 `AWAITING_DATA`，不设提前消耗算力的分片工单。
+
 ## 1. 本仓是什么
 
 **自然当对方律师。** 预言在数据之前登记：窗口与阈值冻结，数据落地之日即开庭之日。本仓不接“解释已有数据”的活，只接“在数据解盲之前写下的赌注”。
