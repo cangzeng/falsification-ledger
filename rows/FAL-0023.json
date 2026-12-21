@@ -47,7 +47,7 @@
     "seed": 20261219
   },
   "protocol_slots": {
-    "threshold_recompute_receipt": false,
+    "threshold_recompute_receipt": true,
     "probe_watch": false,
     "external_recompute": false,
     "pdf_equivalent_anchor": true
@@ -65,6 +65,16 @@
       "from": "PREREGISTERED",
       "to": "AWAITING_DATA",
       "actor": "registrar"
+    },
+    {
+      "timestamp": "2026-12-21T03:19:58Z",
+      "event": "threshold_recompute_receipt",
+      "actor": "david8881818",
+      "slot": "threshold_recompute_receipt",
+      "note": "External receipt (david8881818): `python tools/ledger_probe.py --root ../probe_root21 --json --evaluate` exit 0, stderr empty; baseline falsification_terminal=0 matches registered_baseline=0, FAL-0023 currently_holds=false before deadline; 20 LEDGER-INTERNAL verdicts emitted. Receipt: receipts/FAL-0023-threshold-recompute-2026-12-21.json",
+      "receipt": "receipts/FAL-0023-threshold-recompute-2026-12-21.json",
+      "stdout_sha256": "433652da4a054c8e2714075b744b8f68119e3e203f216521d4556c43233e756c",
+      "script_sha256": "64fc4936f800c6874b757588f13a98adb6e2206d65ae00e479f6ceeb3c039c9f"
     }
   ]
 }
