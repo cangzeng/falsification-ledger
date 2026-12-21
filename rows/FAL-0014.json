@@ -1,70 +1,80 @@
 {
-  "prophecy_id": "FAL-0014",
-  "prophecy_statement": "到 2027-01-31T23:59:59Z，PHY-0048..PHY-0051 中至少 1 行状态达到 VERIFIED。",
-  "source_anchor": {
-    "path": "sources/INTERNAL-PREDICTIONS-2026-12-19.md",
-    "line": 1,
-    "quote": "IP-2026-12-19-01",
-    "source_frozen_at": "2026-12-19T06:00:00Z",
-    "pdf_equivalent_anchor": "sources/INTERNAL-PREDICTIONS-2026-12-19.md@local-2026-12-19:\"IP-2026-12-19-01\"",
-    "source_sha256": "5901af23dde4617bef29269a8f65a56d641351762a5463792da97e1123782d06",
-    "note": "internal-audit self-prediction; local frozen source file"
+ "prophecy_id": "FAL-0014",
+ "prophecy_statement": "到 2027-01-31T23:59:59Z，PHY-0048..PHY-0051 中至少 1 行状态达到 VERIFIED。",
+ "source_anchor": {
+  "path": "sources/INTERNAL-PREDICTIONS-2026-12-19.md",
+  "line": 1,
+  "quote": "IP-2026-12-19-01",
+  "source_frozen_at": "2026-12-19T06:00:00Z",
+  "pdf_equivalent_anchor": "sources/INTERNAL-PREDICTIONS-2026-12-19.md@local-2026-12-19:\"IP-2026-12-19-01\"",
+  "source_sha256": "5901af23dde4617bef29269a8f65a56d641351762a5463792da97e1123782d06",
+  "note": "internal-audit self-prediction; local frozen source file"
+ },
+ "frozen_window": {
+  "observation_window": "deadline 2027-01-31T23:59:59Z; physics ledger row states at deadline",
+  "deadline": "2027-01-31T23:59:59Z",
+  "registered_at": "2026-12-19T06:30:00Z",
+  "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-19T06:30:00Z",
+  "data_release_status": "AWAITING_DATA"
+ },
+ "threshold": {
+  "sigma_threshold": 5.0,
+  "definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，PHY-0048..PHY-0051 中至少 1 行状态达到 VERIFIED。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
+  "recompute_script": "tools/ledger_probe.py@HEAD"
+ },
+ "probe": {
+  "channel": "LEDGER-INTERNAL",
+  "mission": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
+  "probe_status": "AWAITING_DATA",
+  "data_source": "local ledger snapshots at deadline: agent-math-ledger / agent-physics-ledger / falsification-ledger",
+  "metric": "new_physics_verified",
+  "comparator": ">=",
+  "target": 1,
+  "registered_baseline": 0,
+  "evaluator": "tools/ledger_probe.py@HEAD"
+ },
+ "verdict_state": "AWAITING_DATA",
+ "registration_class": "PREREGISTERED",
+ "evidence_tier": "L1",
+ "post_hoc_reason": "",
+ "refutation_shape": [
+  "at the deadline the metric fails the registered predicate (new_physics_verified >= 1) => FALSIFIED (death certificate)",
+  "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
+  "source withdrawal or a deadline/window chosen after data => REVERSAL"
+ ],
+ "backend_declaration": {
+  "python": "3.13.16",
+  "seed": 20261219
+ },
+ "protocol_slots": {
+  "threshold_recompute_receipt": true,
+  "probe_watch": false,
+  "external_recompute": false,
+  "pdf_equivalent_anchor": true
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T06:30:00Z",
+   "event": "preregistered",
+   "actor": "registrar",
+   "note": "internal ledger self-prediction; baseline metric recorded at registration: 0"
   },
-  "frozen_window": {
-    "observation_window": "deadline 2027-01-31T23:59:59Z; physics ledger row states at deadline",
-    "deadline": "2027-01-31T23:59:59Z",
-    "registered_at": "2026-12-19T06:30:00Z",
-    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-19T06:30:00Z",
-    "data_release_status": "AWAITING_DATA"
+  {
+   "timestamp": "2026-12-19T06:30:00Z",
+   "event": "state_transition",
+   "from": "PREREGISTERED",
+   "to": "AWAITING_DATA",
+   "actor": "registrar"
   },
-  "threshold": {
-    "sigma_threshold": 5.0,
-    "definition": "primary binary predicate: 到 2027-01-31T23:59:59Z，PHY-0048..PHY-0051 中至少 1 行状态达到 VERIFIED。 | five sigma is the court booking convention, not the threshold; tools/ledger_probe.py computes the metric.",
-    "recompute_script": "tools/ledger_probe.py@HEAD"
-  },
-  "probe": {
-    "channel": "LEDGER-INTERNAL",
-    "mission": "falsification-ledger internal audit (self-prediction over sibling ledger state)",
-    "probe_status": "AWAITING_DATA",
-    "data_source": "local ledger snapshots at deadline: agent-math-ledger / agent-physics-ledger / falsification-ledger",
-    "metric": "new_physics_verified",
-    "comparator": ">=",
-    "target": 1,
-    "registered_baseline": 0,
-    "evaluator": "tools/ledger_probe.py@HEAD"
-  },
-  "verdict_state": "AWAITING_DATA",
-  "registration_class": "PREREGISTERED",
-  "evidence_tier": "L1",
-  "post_hoc_reason": "",
-  "refutation_shape": [
-    "at the deadline the metric fails the registered predicate (new_physics_verified >= 1) => FALSIFIED (death certificate)",
-    "at the deadline the metric satisfies the predicate => SURVIVED receipt, not proof of the framework",
-    "source withdrawal or a deadline/window chosen after data => REVERSAL"
-  ],
-  "backend_declaration": {
-    "python": "3.13.16",
-    "seed": 20261219
-  },
-  "protocol_slots": {
-    "threshold_recompute_receipt": false,
-    "probe_watch": false,
-    "external_recompute": false,
-    "pdf_equivalent_anchor": true
-  },
-  "history": [
-    {
-      "timestamp": "2026-12-19T06:30:00Z",
-      "event": "preregistered",
-      "actor": "registrar",
-      "note": "internal ledger self-prediction; baseline metric recorded at registration: 0"
-    },
-    {
-      "timestamp": "2026-12-19T06:30:00Z",
-      "event": "state_transition",
-      "from": "PREREGISTERED",
-      "to": "AWAITING_DATA",
-      "actor": "registrar"
-    }
-  ]
+  {
+   "timestamp": "2026-12-20T01:02:58Z",
+   "event": "threshold_recompute_receipt",
+   "actor": "david8881818",
+   "slot": "threshold_recompute_receipt",
+   "note": "External receipt (david8881818): `python tools/ledger_probe.py --root ../probe_root --json --evaluate` exit 0, stderr empty; baseline new_physics_verified=0 matches registered_baseline=0, FAL-0014 currently_holds=false before deadline; 22 LEDGER-INTERNAL verdicts emitted. Receipt: receipts/FAL-0014-threshold-recompute-2026-12-20.json",
+   "receipt": "receipts/FAL-0014-threshold-recompute-2026-12-20.json",
+   "stdout_sha256": "12aed2e73d7e987035b92fbca991e2819bf12d9e0cb9f839b7c21c4fd1f87eff",
+   "script_sha256": "64fc4936f800c6874b757588f13a98adb6e2206d65ae00e479f6ceeb3c039c9f"
+  }
+ ]
 }
