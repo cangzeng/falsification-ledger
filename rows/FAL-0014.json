@@ -75,6 +75,12 @@
    "receipt": "receipts/FAL-0014-threshold-recompute-2026-12-20.json",
    "stdout_sha256": "12aed2e73d7e987035b92fbca991e2819bf12d9e0cb9f839b7c21c4fd1f87eff",
    "script_sha256": "64fc4936f800c6874b757588f13a98adb6e2206d65ae00e479f6ceeb3c039c9f"
+  },
+  {
+   "timestamp": "2026-12-21T03:43:15Z",
+   "event": "registrar_correction",
+   "actor": "registrar",
+   "note": "Receipt prose and summary.verdict_count said 22 LEDGER-INTERNAL verdicts; the pinned stdout (sha256 12aed2e73d7e987035b92fbca991e2819bf12d9e0cb9f839b7c21c4fd1f87eff, 3929 bytes) contains 20 verdict entries: FAL-0014..FAL-0023 and FAL-0026..FAL-0035. FAL-0024/0025 are external-evidence-watch rows whose metrics ledger_probe does not collect. Slot acceptance rests on exit 0, byte-identical stdout hash, and FAL-0014 currently_holds=false; verdict_state and score are unchanged."
   }
  ]
 }
