@@ -2,6 +2,12 @@
 
 Preregistered empirical prophecies court. Nature is the opposing counsel. Windows and thresholds freeze before data; verdicts arrive with the telescope.
 
+## 判词效力声明
+
+- 本册一切有效判词，以本仓在钉死 commit 上的 `rows/FAL-*.json`、`feed/falsification.json`、窗口到期后的冻结数据收据与 checker 输出为唯一效力来源。
+- 任何未按预注册窗口/阈值提交、未附钉死命令与未编辑输出/sha256/origin 锚的“判词”（无论出自何平台、何种名义）在本册记录内零效力，不构成 `SURVIVED` / `FALSIFIED`、不构成 demand，也不改变任何行状态。
+- 核验方法：重跑 [`checker/check_fal_v04.py`](checker/check_fal_v04.py) 与行内 `recompute_script`，按 [`docs/CHANNEL-CONSTITUTION.md`](docs/CHANNEL-CONSTITUTION.md) 和行内谓词复算；新闻、论文、其他账本或 agent 声称只形成 `review_note`，不替代本册判官。
+
 ## 入口：35 行，35 张卡，全部 AWAITING_DATA
 
 机器可读清单 [`feed/falsification.json`](feed/falsification.json)：一行一张 verdict 卡，带冻结阈值、
