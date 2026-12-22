@@ -1,3 +1,4 @@
+
 {
   "prophecy_id": "FAL-0012",
   "prophecy_statement": "AS-21（D:Remark 9.6，外部账本登记 9.1）：在冻结规则 R9（紧化拓扑不变量与手征代数数一一对应）下，未来十年窗口（W9：CMB 与高能对撞）应给出不少于一条独立观测证据（X9），其中至少一条达到统计显著（Y9）；状态未跑（not_run）。",
@@ -44,7 +45,7 @@
     "seed": 20261211
   },
   "protocol_slots": {
-    "threshold_recompute_receipt": false,
+    "threshold_recompute_receipt": true,
     "probe_watch": false,
     "external_recompute": false,
     "pdf_equivalent_anchor": true
@@ -62,6 +63,15 @@
       "from": "PREREGISTERED",
       "to": "AWAITING_DATA",
       "actor": "registrar"
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "event": "threshold_recompute_receipt",
+      "actor": "oliver6661818",
+      "slot": "threshold_recompute_receipt",
+      "note": "External receipt: threshold_recompute.py --self-test exit 0, FUZZ_ALL_OK; stdlib only. Calibration only; no verdict. Receipt: receipts/FAL-0012-threshold-recompute-2026-12-22.json",
+      "receipt": "receipts/FAL-0012-threshold-recompute-2026-12-22.json",
+      "stdout_sha256": "57cf6e7dd7329ab4490de9c352d21aa704c8e669e101c3934f334ca105aff4d7"
     }
   ]
 }
