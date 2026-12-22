@@ -2,12 +2,13 @@
   "prophecy_id": "FAL-0001",
   "prophecy_statement": "CMB 非高斯性 f_NL 约等于 -3.2；观测显著偏离即挑战该物理实现路径。",
   "source_anchor": {
-    "path": "F:/投稿/101/物理/555/总的.md",
+    "path": "sources/FAL-0001-0004-source.md",
     "line": 831,
     "quote": "CMB非高斯性",
     "source_frozen_at": "2026-06-09T20:09:30+08:00",
     "zenodo_claim": "领域地图.md:6 声明全部内容已取得 Zenodo 公开时间戳；本仓未逐篇核验 DOI",
-    "pdf_equivalent_anchor": "DEBTED"
+    "pdf_equivalent_anchor": "DEBTED",
+    "source_sha256": "30b806e6d17a08192b42942dd235975c0b167b98057bef0157902fd31a078b20"
   },
   "frozen_window": {
     "observation_window": "CMB-S4 / LiteBIRD 首次公开宇宙学数据释放",
@@ -78,6 +79,12 @@
       "receipt": "receipts/FAL-0001-threshold-recompute-2026-12-19.json",
       "stdout_sha256": "57cf6e7dd7329ab4490de9c352d21aa704c8e669e101c3934f334ca105aff4d7",
       "script_sha256": "0f674246725c44c2aed72ef5dfce3a6ea6064765d55a98f21663663fda5c49b0"
+    },
+    {
+      "timestamp": "2026-12-22T03:46:13Z",
+      "event": "source_anchor_repair",
+      "actor": "registrar",
+      "note": "Replaced non-portable absolute Windows path F:/投稿/101/物理/555/总的.md with byte-identical in-repo copy sources/FAL-0001-0004-source.md (sha256 30b806e6d17a08192b42942dd235975c0b167b98057bef0157902fd31a078b20); line number and quote unchanged; no verdict/state change."
     }
   ]
 }

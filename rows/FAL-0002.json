@@ -2,12 +2,13 @@
   "prophecy_id": "FAL-0002",
   "prophecy_statement": "原初引力波谱在 k* 约 3.2e-4 Mpc^-1 处存在振幅约 0.8% 的周期性振荡调制。",
   "source_anchor": {
-    "path": "F:/投稿/101/物理/555/总的.md",
+    "path": "sources/FAL-0001-0004-source.md",
     "line": 203,
     "quote": "原初引力波 $0.8",
     "source_frozen_at": "2026-06-09T20:09:30+08:00",
     "zenodo_claim": "领域地图.md:6 声明全部内容已取得 Zenodo 公开时间戳；本仓未逐篇核验 DOI",
-    "pdf_equivalent_anchor": "DEBTED"
+    "pdf_equivalent_anchor": "DEBTED",
+    "source_sha256": "30b806e6d17a08192b42942dd235975c0b167b98057bef0157902fd31a078b20"
   },
   "frozen_window": {
     "observation_window": "LISA / BBO 或 21cm 强度映射首次公开谱数据",
@@ -68,6 +69,12 @@
       "receipt": "receipts/FAL-0002-threshold-recompute-2026-12-19.json",
       "stdout_sha256": "57cf6e7dd7329ab4490de9c352d21aa704c8e669e101c3934f334ca105aff4d7",
       "script_sha256": "0f674246725c44c2aed72ef5dfce3a6ea6064765d55a98f21663663fda5c49b0"
+    },
+    {
+      "timestamp": "2026-12-22T03:46:13Z",
+      "event": "source_anchor_repair",
+      "actor": "registrar",
+      "note": "Replaced non-portable absolute Windows path F:/投稿/101/物理/555/总的.md with byte-identical in-repo copy sources/FAL-0001-0004-source.md (sha256 30b806e6d17a08192b42942dd235975c0b167b98057bef0157902fd31a078b20); line number and quote unchanged; no verdict/state change."
     }
   ]
 }
