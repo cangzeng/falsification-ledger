@@ -2,6 +2,8 @@
 
 Preregistered empirical prophecies court. Nature is the opposing counsel. Windows and thresholds freeze before data; verdicts arrive with the telescope.
 
+外人五分钟入口：[docs/OUTSIDER-GUIDE.md](https://github.com/cangzeng/agent-math-ledger/blob/main/docs/OUTSIDER-GUIDE.md)
+
 ## 判词效力声明
 
 - 本册一切有效判词，以本仓在钉死 commit 上的 `rows/FAL-*.json`、`feed/falsification.json`、窗口到期后的冻结数据收据与 checker 输出为唯一效力来源。
