@@ -1,15 +1,15 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-22T03:48:43Z",
+  "generated_at": "2026-12-23T02:58:56.858071+00:00",
   "this_repository": "cangzeng/falsification-ledger",
   "registers": {
     "math": {
       "repository": "cangzeng/agent-math-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/feed/agent-math.json",
-      "cards": 297,
+      "cards": 312,
       "states": {
-        "ADMISSIBLE": 8,
-        "ARTIFACT_OPEN": 52,
+        "ADMISSIBLE": 10,
+        "ARTIFACT_OPEN": 65,
         "JUDGEMENT": 3,
         "MATERIAL_DEBT": 136,
         "BACKEND_LIMITED": 0,
@@ -50,8 +50,8 @@
     }
   },
   "totals": {
-    "rows": 453,
-    "cards": 458,
-    "runnable": 34
+    "rows": 466,
+    "cards": 473,
+    "runnable": 36
   }
 }
