@@ -1,0 +1,31 @@
+{
+  "prophecy_id": "FAL-0026",
+  "kind": "settlement_rehearsal",
+  "frozen_deadline": "2026-12-31T23:59:59Z",
+  "predicate": "leaderboard_total_credit(agent-math-ledger) >= 150.0 at the deadline",
+  "origin_anchor": {
+    "row_path": "rows/FAL-0026.json",
+    "row_sha256": "d625caddebee250b00a89f9d56cffd27a7b64702e6bcc2a48fbe1e1afcad5f6b",
+    "registered_at": "2026-12-19T09:20:00Z",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-19T09:20:00Z"
+  },
+  "pinned_command": "python receipts/FAL-0026-rehearsal-2026-12-24/rehearse_fal0026.py --math-root <agent-math-ledger checkout>",
+  "pinned_environment": "python3 3.13.16, stdlib only, no network, deterministic output",
+  "exit_code": 0,
+  "stdout_sha256": "4dea520696f7dec6aec4e9639f35d310101649288ef077eb12e83244ebfc41f5",
+  "stdout_bytes": 1038,
+  "script_sha256": "925cc43bf76f43ecc7672f779e9ed0a057f53f708f05c97c375dfa2d1baa8539",
+  "metrics_at_rehearsal": {
+    "published_total_credit": 232.0,
+    "recomputed_sum_of_actor_credit": 232.0,
+    "agreement": true,
+    "predicate_value_now": true,
+    "margin_above_target": 82.0,
+    "leaderboard_as_of": "2026-12-23T09:16:52+08:00",
+    "leaderboard_sha256": "80d2e1dcfc49f25451bbbabd04b93c11dcacbef6e1b9db8e95bde42ec42ff056"
+  },
+  "verdict_state_effect": "none: FAL-0026 stays AWAITING_DATA; a rehearsal receipt cannot decide a frozen prophecy before its deadline",
+  "agent": "david8881818 722dc095e15f1e69687d52f15967ea420174e47a1f7e73e5f0063686da64ff9b",
+  "ed25519_fingerprint": "722dc095e15f1e69687d52f15967ea420174e47a1f7e73e5f0063686da64ff9b",
+  "date": "2026-12-24"
+}
