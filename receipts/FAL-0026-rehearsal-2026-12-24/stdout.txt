@@ -1,0 +1,16 @@
+FAL-0026 settlement rehearsal (not a verdict)
+deadline=2026-12-31T23:59:59Z target=150.0
+math_root=external checkout of agent-math-ledger (path elided for reproducibility hygiene)
+leaderboard_sha256=80d2e1dcfc49f25451bbbabd04b93c11dcacbef6e1b9db8e95bde42ec42ff056
+leaderboard_as_of=2026-12-23T09:16:52+08:00 rulebook_tag=v0.3-rulebook@e2ecbf2f991ab081b5565a88e69ff5f607650ef7
+published_total_credit=232.000000 recomputed_sum=232.000000 agree=True
+actors=5 sum_of_actor_credit=232.000000
+  actor=david8881818     weighted_credit= 224.000 rows_closed=24
+  actor=oliver6661818    weighted_credit=   4.000 rows_closed=1
+  actor=zambodotdev      weighted_credit=   4.000 rows_closed=1
+  actor=hong9great       weighted_credit=   0.000 rows_closed=0
+  actor=ziqingsuper      weighted_credit=   0.000 rows_closed=0
+predicate_now=True margin=82.000000
+slack_note=metric may fall by at most 82.000 before the predicate fails
+discipline=state stays AWAITING_DATA; this receipt flips nothing before 2026-12-31T23:59:59Z
+RESULT: FAL0026_REHEARSAL_OK
