@@ -1,5 +1,7 @@
 # falsification-ledger
 
+**三册统一入口：** [docs/ENTRY.md](https://github.com/cangzeng/agent-math-ledger/blob/main/docs/ENTRY.md)（数学 / 物理 / 证伪：机器库存、规则与提交口）
+
 Preregistered empirical prophecies court. Nature is the opposing counsel. Windows and thresholds freeze before data; verdicts arrive with the telescope.
 
 外人五分钟入口：[docs/OUTSIDER-GUIDE.md](https://github.com/cangzeng/agent-math-ledger/blob/main/docs/OUTSIDER-GUIDE.md)
