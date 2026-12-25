@@ -23,7 +23,8 @@
     "skipped_lines": 0,
     "predicate_value_now": true,
     "margin_above_target": 32.0,
-    "phy_main": "9c294dd912c36c23c91e6549e6cecb12d85c5811"
+    "phy_main": "0193ea2aab2eebd5d84601827f6efb7de78a63ca",
+    "phy_main_note": "snapshot after physics PR #29 merged; re-run gives verified_rows=12, recomputed_external_demand_total=48.0, stdout_sha256 39e7bb699995a9c2814cfd7472b51650db40058d98bc5d854ab9ff8597fff677 (earlier 9c294dd snapshot gave 11 rows / 44.0)"
   },
   "verdict_state_effect": "none: FAL-0019 stays AWAITING_DATA; a rehearsal receipt cannot decide a frozen prophecy before its deadline",
   "method_note": "the total is recomputed from rows/*.json by applying the published certificate weights and skipping registrar/related-actor lines; the checker scalar is recorded only as a cross-check, never as an input",

@@ -14,6 +14,7 @@ between the two would be visible instead of hidden.
 
 ## Observed at rehearsal
 
+- Physics snapshot: `cangzeng/agent-physics-ledger@0193ea2aab2eebd5d84601827f6efb7de78a63ca` (after PR #29 merged; the earlier `9c294dd` snapshot gives 11 rows / 44.0).
 - 176 rows scanned, 12 `VERIFIED` rows, 12 credited certificate lines, 0 skipped.
 - Recomputed total: **48.0**; checker scalar: **48.0**; agreement: yes.
 - Predicate now: **true**, margin **+32.0**.
