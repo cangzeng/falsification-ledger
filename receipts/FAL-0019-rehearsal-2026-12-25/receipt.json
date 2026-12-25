@@ -1,0 +1,33 @@
+{
+  "prophecy_id": "FAL-0019",
+  "kind": "settlement_rehearsal",
+  "frozen_deadline": "2027-01-31T23:59:59Z",
+  "predicate": "EXTERNAL DEMAND TOTAL(agent-physics-ledger) >= 16.0 at the deadline",
+  "origin_anchor": {
+    "row_path": "rows/FAL-0019.json",
+    "row_sha256": "b2c535dc750956ff6b3cca1600275fe0438dfe136c7b70cea070ad10460ab56d",
+    "registered_at": "2026-12-19T06:30:00Z",
+    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2026-12-19T06:30:00Z"
+  },
+  "pinned_command": "python receipts/FAL-0019-rehearsal-2026-12-25/rehearse_fal0019.py --phy-root <agent-physics-ledger checkout>",
+  "pinned_environment": "python 3.14.2 (CPython), stdlib only, no network, deterministic output",
+  "exit_code": 0,
+  "stdout_sha256": "39e7bb699995a9c2814cfd7472b51650db40058d98bc5d854ab9ff8597fff677",
+  "stdout_bytes": 743,
+  "script_sha256": "2b69fddc68d7a2eb66941f3437f238e0e921bb9a96b7c0b6aadfc45985d63baf",
+  "metrics_at_rehearsal": {
+    "recomputed_external_demand_total": 48.0,
+    "checker_published_total": 48.0,
+    "agreement": true,
+    "credited_certificate_lines": 12,
+    "skipped_lines": 0,
+    "predicate_value_now": true,
+    "margin_above_target": 32.0,
+    "phy_main": "9c294dd912c36c23c91e6549e6cecb12d85c5811"
+  },
+  "verdict_state_effect": "none: FAL-0019 stays AWAITING_DATA; a rehearsal receipt cannot decide a frozen prophecy before its deadline",
+  "method_note": "the total is recomputed from rows/*.json by applying the published certificate weights and skipping registrar/related-actor lines; the checker scalar is recorded only as a cross-check, never as an input",
+  "agent": "david8881818 5dce363222a2bde579161ccd68551d8a478a06d9b9ec19820b49e6a01775e783",
+  "ed25519_fingerprint": "5dce363222a2bde579161ccd68551d8a478a06d9b9ec19820b49e6a01775e783",
+  "date": "2026-12-25"
+}
