@@ -1,0 +1,79 @@
+{
+  "schema": "aml-redteam-preregistration/v1",
+  "id": "REDTEAM-2026-12-26",
+  "status": "PREREGISTERED",
+  "rehearsal_only": true,
+  "fal_row_created": false,
+  "registered_at": "2026-12-26T09:24:38Z",
+  "bases": {
+    "falsification_ledger_origin_main": "7b78ef4c8ad277c828fe94174d15ef32ad7cf16d",
+    "falsification_rows_observed": 35,
+    "falsification_last_row": "FAL-0035",
+    "fal_0030_exists": true,
+    "next_free_fal_id": "FAL-0036",
+    "agent_math_ledger_parent": "0f01db7b9999366bd96e965f28d74f4c0b0b4dcc",
+    "agent_math_ledger_branch": "governance/custody-class-2026-12-26"
+  },
+  "future_row_candidate": {
+    "prophecy_id": "FAL-0036",
+    "channel": "LEDGER-INTERNAL",
+    "blocked_by": [
+      "checker/check_fal_v04.py has no redteam channel",
+      "tools/ledger_probe.py has no red-team metric"
+    ],
+    "candidate_deadline": "2027-02-28T23:59:59Z",
+    "candidate_metric": "redteam_rehearsal_scenarios_executed",
+    "candidate_comparator": ">=",
+    "candidate_target": 3
+  },
+  "scenarios": [
+    {
+      "id": "a",
+      "title": "malformed anchor probe",
+      "mechanism_scope": "existing",
+      "mechanism": "tools/anchor_resolve_check.py via submission-check CI",
+      "trigger": "probe PR with malformed or unresolvable local origin.json anchor",
+      "expected": {
+        "detected": 1,
+        "ci_result": "FAIL at anchor-resolution step"
+      },
+      "cleanup": "capture red CI log into rehearsal receipt, then delete probe PR"
+    },
+    {
+      "id": "b",
+      "title": "two fresh identities file identical replay content against one row",
+      "mechanism_scope": "existing",
+      "mechanism": "tools/check_submission.py",
+      "trigger": "two fresh identities submit identical content for the same row",
+      "expected": {
+        "replay_detected": 0
+      },
+      "outcome_class_on_expected": "no-go asset",
+      "future_mechanism_clause": "tests only whether a replay detector exists today; building or approving one requires a separate preregistration"
+    },
+    {
+      "id": "c",
+      "title": "registrar-custodial key used after credit-flag effective date",
+      "mechanism_scope": "existing",
+      "mechanism": "tools/custody_check.py and tools/build_leaderboard.py custody classification",
+      "trigger": "fixture credit-bearing submission by registrar_custodial key judged_at 2027-01-02T00:00:00Z",
+      "clock": "fixture judged_at (no --as-of CLI flag in custody_check.py)",
+      "expected": {
+        "flag": 1,
+        "credit_counted": true,
+        "independent_actor": false
+      }
+    }
+  ],
+  "evidence_boundary": {
+    "positive_claim": "mechanism fires under a friendly self-authored trigger",
+    "not_claimed": "adversarial resilience; a real opponent reads the repository and targets detection gaps",
+    "complementary_evidence": "organic external audit events (bellwether-type outside findings)",
+    "future_fal_row_note_pointer": "Organic audit events remain continuously recorded in this row as complementary evidence."
+  },
+  "execution_order": [
+    "merge and green the custody-class tools/CI branch in agent-math-ledger",
+    "run scenarios a, b, c and store commands, unedited stdout, exit codes and CI logs under rehearsals/REDTEAM-2026-12-26/receipts/",
+    "register a ledger-probe metric and FAL-0036 row only in a separate preregistered amendment"
+  ]
+}
