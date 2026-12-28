@@ -47,7 +47,7 @@
     "seed": 20261219
   },
   "protocol_slots": {
-    "threshold_recompute_receipt": false,
+    "threshold_recompute_receipt": true,
     "probe_watch": false,
     "external_recompute": false,
     "pdf_equivalent_anchor": true
@@ -65,6 +65,16 @@
       "from": "PREREGISTERED",
       "to": "AWAITING_DATA",
       "actor": "registrar"
+    },
+    {
+      "timestamp": "2026-12-28T04:26:17Z",
+      "event": "threshold_recompute_receipt",
+      "actor": "david8881818",
+      "slot": "threshold_recompute_receipt",
+      "note": "External receipt (david8881818): `python tools/ledger_probe.py --root ../../day28 --json --evaluate` exit 0 on clean 2026-12-28 sibling snapshots (math 703a2f57, physics 7e870178, falsification 12ccc305); metric math_tasks_admissible=15 >= target 10; stdout CRLF 3929 bytes, sha 6a61061830314e9c..., LF-normalised sha 2c9811dd1f1ab9af...; pre-deadline, not a verdict. Receipt: receipts/FAL-0030-threshold-recompute-2026-12-28.json",
+      "receipt": "receipts/FAL-0030-threshold-recompute-2026-12-28.json",
+      "stdout_sha256": "6a61061830314e9ca28feccee278ffb625a3fa3f38bc41f328f78eee0f859322",
+      "script_sha256": "64fc4936f800c6874b757588f13a98adb6e2206d65ae00e479f6ceeb3c039c9f"
     }
   ]
 }
