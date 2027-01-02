@@ -1,0 +1,194 @@
+{
+  "schema": "fal-lifecycle-analysis/v1",
+  "state_graph": {
+    "states": [
+      "PREREGISTERED",
+      "AWAITING_DATA",
+      "ADJUDICATING",
+      "SURVIVED",
+      "FALSIFIED"
+    ],
+    "initial_state": "PREREGISTERED",
+    "terminal_states": [
+      "SURVIVED",
+      "FALSIFIED"
+    ],
+    "normal_edges": {
+      "PREREGISTERED": [
+        "AWAITING_DATA"
+      ],
+      "AWAITING_DATA": [
+        "ADJUDICATING"
+      ],
+      "ADJUDICATING": [
+        "FALSIFIED",
+        "SURVIVED"
+      ],
+      "SURVIVED": [
+        "SURVIVED"
+      ],
+      "FALSIFIED": [
+        "FALSIFIED"
+      ]
+    },
+    "reversal_edges": {
+      "SURVIVED": [
+        "AWAITING_DATA"
+      ],
+      "FALSIFIED": [
+        "AWAITING_DATA"
+      ]
+    },
+    "normal_sccs": [
+      [
+        "ADJUDICATING"
+      ],
+      [
+        "AWAITING_DATA"
+      ],
+      [
+        "FALSIFIED"
+      ],
+      [
+        "PREREGISTERED"
+      ],
+      [
+        "SURVIVED"
+      ]
+    ],
+    "normal_bottom_sccs": [
+      [
+        "FALSIFIED"
+      ],
+      [
+        "SURVIVED"
+      ]
+    ],
+    "nonterminal_closed_classes_normal": [],
+    "reversal_sccs": [
+      [
+        "PREREGISTERED"
+      ],
+      [
+        "ADJUDICATING",
+        "AWAITING_DATA",
+        "FALSIFIED",
+        "SURVIVED"
+      ]
+    ],
+    "reversal_bottom_sccs": [
+      [
+        "ADJUDICATING",
+        "AWAITING_DATA",
+        "FALSIFIED",
+        "SURVIVED"
+      ]
+    ],
+    "nonterminal_closed_classes_with_reversal": [],
+    "states_can_reach_terminal": {
+      "PREREGISTERED": true,
+      "AWAITING_DATA": true,
+      "ADJUDICATING": true,
+      "SURVIVED": true,
+      "FALSIFIED": true
+    },
+    "states_unable_to_reach_terminal": [],
+    "states_reachable_from_initial": [
+      "ADJUDICATING",
+      "AWAITING_DATA",
+      "FALSIFIED",
+      "PREREGISTERED",
+      "SURVIVED"
+    ],
+    "states_unreachable_from_initial": []
+  },
+  "operational": {
+    "total_rows": 37,
+    "state_counts": {
+      "AWAITING_DATA": 37
+    },
+    "occupied_states": [
+      "AWAITING_DATA"
+    ],
+    "occupied_state_fraction": {
+      "AWAITING_DATA": 1.0
+    },
+    "registration_class_counts": {
+      "POST_HOC": 1,
+      "PREREGISTERED": 36
+    },
+    "observed_transitions": {
+      "PREREGISTERED->AWAITING_DATA": 37
+    },
+    "observed_transition_total": 37,
+    "observed_reversal_count": 0,
+    "observed_exits_from_awaiting_data": 0,
+    "observed_terminal_rows": 0,
+    "unblinding_field_kinds": {
+      "future_sentinel": 36,
+      "post_hoc_sentinel": 1
+    },
+    "future_sentinel_rows": 36,
+    "concrete_unblinding_rows": 0,
+    "post_hoc_data_seen_rows": [
+      "FAL-0004"
+    ],
+    "preregistered_unblinded_rows": [],
+    "preregistration_completeness_blocked_rows": [
+      "FAL-0036",
+      "FAL-0037"
+    ],
+    "rows_not_in_awaiting_data": [],
+    "oldest_registered_at": "2026-12-05T20:02:00+08:00",
+    "newest_registered_at": "2027-01-02T16:52:03+08:00"
+  },
+  "closed_class_reading": {
+    "normal_bottom_sccs": [
+      [
+        "FALSIFIED"
+      ],
+      [
+        "SURVIVED"
+      ]
+    ],
+    "nonterminal_closed_classes_normal": [],
+    "reversal_bottom_sccs": [
+      [
+        "ADJUDICATING",
+        "AWAITING_DATA",
+        "FALSIFIED",
+        "SURVIVED"
+      ]
+    ],
+    "nonterminal_closed_classes_with_reversal": [],
+    "states_unable_to_reach_terminal": [],
+    "occupied_states_that_are_normal_bottom_sccs": [],
+    "is_occupied_state_a_closed_class_normal": false,
+    "reading": "AWAITING_DATA is not a graph closed class; it is a transitory state with a legal outgoing edge to ADJUDICATING and zero observed exits in the row history."
+  },
+  "anytime_valid_ledger": {
+    "trigger_rule": "ACTIVE if any PREREGISTERED row loses the FUTURE_UNOBSERVED_AS_OF sentinel, any row leaves AWAITING_DATA, or any observed history transition leaves AWAITING_DATA",
+    "trigger_state": "INACTIVE",
+    "trigger_reasons": [],
+    "legacy_data_seen_rows": [
+      "FAL-0004"
+    ],
+    "legacy_data_seen_policy_note": "POST_HOC rows with DATA_SEEN are reported separately; they do not flip the PREREGISTERED unblinding trigger by themselves"
+  },
+  "alerts": [
+    "ZERO_OBSERVED_EXITS_FROM_AWAITING_DATA",
+    "POST_HOC_DATA_SEEN_LEGACY:FAL-0004",
+    "PREREG_COMPLETENESS_BLOCKED:FAL-0036,FAL-0037"
+  ],
+  "errors": [],
+  "checks": {
+    "all_rows_state_valid": true,
+    "all_history_transitions_legal": true,
+    "all_states_can_reach_terminal": true,
+    "no_nonterminal_closed_class_normal": true,
+    "no_nonterminal_closed_class_with_reversal": true,
+    "pass": true
+  },
+  "pass": true,
+  "rows_dir": "rows"
+}
