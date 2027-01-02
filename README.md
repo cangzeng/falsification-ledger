@@ -34,7 +34,8 @@ Preregistered empirical prophecies court. Nature is the opposing counsel. Window
 由 `tools/ledger_probe.py` 新增的 leaderboard 合计与物理/证伪行数指标判定；
 登记 spec `data/internal-predictions-2026-12-19-b.json`，源文件 `sources/INTERNAL-PREDICTIONS-2026-12-19-B.md`。
 `FAL-0036..FAL-0037` 是 2027-01-02 从 Post-Bayesian 语料（`post-bayesian-corpus@9b25e15`）登记的 `external-literature-watch` 预注册未来行：FAL-0036 对应 O 卷（ATT-19）行为裁决（not_run，无数据、无完成日期），FAL-0037 对应 P 卷（ATT-20，P-R-1.0）市场结构断裂裁决（not_run，Table 2 的 L04–L10 事件窗口为占位符，须在解盲前以新版本键补齐）。源摘录 `sources/POST-BAYESIAN-O-P-2027-01-02.md`。
-最新检查器：`python checker/check_fal_v04.py`（`--poison` 应被拒）；v0.3 仍保留兼容。
+`FAL-0036` 的完备性分型为 `DESIGN_ONLY`（无数值阈值、`unblinding_blocked=true`），`FAL-0037` 为 `INCOMPLETE_OBJECT_LIST`（数值阈值已冻结，10 项事件清单仅冻结 3 项，`unblinding_blocked=true`）。
+最新检查器：`python checker/check_fal_v04.py`（`--poison` 应被拒；`--selftest` 覆盖预注册完备性与占位符扫描 10 例）；v0.3 仍保留兼容。
 
 > `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 37 张都只能得 0。
 

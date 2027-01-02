@@ -20,6 +20,7 @@
 | `backend_declaration` | object | 钉 Python 版本与 seed |
 | `protocol_slots` | object | 四件缺失槽，键必须齐：`threshold_recompute_receipt` / `probe_watch` / `external_recompute` / `pdf_equivalent_anchor` |
 | `history` | array | 第一条为注册事件，状态机转移逐条可追 |
+| `preregistration_completeness` | object | 预注册完备性：`schema="fal-preregistration-completeness/v1"`、`status`、两个冻结布尔、对象计数、`unblinding_blocked`；2027-01-03T00:00:00+08:00 起 PREREGISTERED 行必填，字段存在时所有行均校验 |
 
 ## 宪法第一条的机器化
 
@@ -47,3 +48,26 @@ PREREGISTERED → AWAITING_DATA → ADJUDICATING → SURVIVED
 1. 达阈值失配 → `FALSIFIED`（死亡证明）；
 2. 未达阈值 → `SURVIVED` 收据，不等于证明；
 3. 源撤稿或协议违例（事后选窗） → `REVERSAL` 翻案。
+
+## 预注册完备性（preregistration_completeness）
+
+`registration_class=PREREGISTERED` 的行在 `registered_at >= 2027-01-03T00:00:00+08:00` 时必须带该字段；更早的历史行可不带，但一旦带出即按同一规则校验。字段形状：
+
+| 字段 | 类型 | 约束 |
+|---|---|---|
+| `schema` | string | 固定 `fal-preregistration-completeness/v1` |
+| `status` | enum | `FULLY_FROZEN` / `INCOMPLETE_OBJECT_LIST` / `DESIGN_ONLY` |
+| `numeric_threshold_frozen` | bool | 数值判据是否已冻结 |
+| `object_list_frozen` | bool | 事件/对象清单是否已冻结 |
+| `object_count_declared` | int/null | 注册声明的对象数 |
+| `object_count_frozen` | int/null | 已冻结具体条目的对象数，不得超过声明数 |
+| `unblinding_blocked` | bool | 任一判据或对象清单未冻结时必须为 `true` |
+| `notes` | string | 可选说明 |
+
+三种分型：
+
+- `FULLY_FROZEN`：两个布尔皆 `true`、计数为正且 `frozen == declared`、`unblinding_blocked=false`，并且冻结字段自动扫描不得命中占位符标记（`Date per the rulebook`、`placeholder`、`占位符`、`TBD`、`TODO`、`待补`）。
+- `INCOMPLETE_OBJECT_LIST`：数值阈值冻结、对象清单未冻结、`0 <= frozen < declared`、`unblinding_blocked=true`，且自动扫描必须在 `frozen_window/threshold/probe` 的可读字段里找到至少一处占位符标记。
+- `DESIGN_ONLY`：数值判据或对象清单至少一个未冻结、`unblinding_blocked=true`；适用于只有定性设计、没有可测试数值谓词的预注册。
+
+checker 的 `--selftest` 覆盖占位符拒收、未来行缺字段拒收、三类分型通过与拒收样例；`--poison` 保留原有事后伪装 L1 的毒例检查。

@@ -1,68 +1,78 @@
 {
-  "prophecy_id": "FAL-0037",
-  "prophecy_statement": "Post-Bayesian P（ATT-20，P-R-1.0，not_run）：在冻结规则 P-R-1.0 下，10 个预注册结构断裂事件中，primary endpoint X（事件后 72 小时内 τ 超过 97.5 百分位且 VIX 低于其 90 百分位）≥9 记为 PASS/SURVIVED，X=8 不确定（需独立样本复核），X≤7 记为 FALSIFIED；精确单侧二项尾概率分别为 11/1024、56/1024、≥176/1024。登记时无测试期数据；Table 2 的 L04–L10 事件窗口仍为占位符（“Date per the rulebook”），在数据解锁前必须以新版本键补齐 10 项事件清单。",
-  "source_anchor": {
-    "path": "sources/POST-BAYESIAN-O-P-2027-01-02.md",
-    "line": 11,
-    "quote": "The rulebook is numbered P-R-1.0, and its freeze date is 1 January 2027. The frozen",
-    "source_frozen_at": "2027-01-02T16:52:03+08:00",
-    "pdf_path": "post-bayesian-corpus/attachments/ATT-20.pdf",
-    "pdf_sha256": "dc89308ea43f895957ea989f512c22901b12494ddfbde2b5c6749ff466c1d732",
-    "text_track": "post-bayesian-corpus/attachments/text/ATT-20.md",
-    "pdf_equivalent_anchor": "post-bayesian-corpus/attachments/text/ATT-20.md@9b25e15c1341830069adcb6cfe500bd1b3dc7a34:\"The rulebook is numbered P-R-1.0, and its freeze date is 1 January 2027.\"",
-    "pdf_page": 3,
-    "note": "source excerpt in sources/POST-BAYESIAN-O-P-2027-01-02.md is copied verbatim from ATT-20 text/PDF; P reports no empirical results; Table 2 lists L01-L03 dates and L04-L10 placeholders; event-list incompleteness is carried as a debt, not repaired silently."
+ "prophecy_id": "FAL-0037",
+ "prophecy_statement": "Post-Bayesian P（ATT-20，P-R-1.0，not_run）：在冻结规则 P-R-1.0 下，10 个预注册结构断裂事件中，primary endpoint X（事件后 72 小时内 τ 超过 97.5 百分位且 VIX 低于其 90 百分位）≥9 记为 PASS/SURVIVED，X=8 不确定（需独立样本复核），X≤7 记为 FALSIFIED；精确单侧二项尾概率分别为 11/1024、56/1024、≥176/1024。登记时无测试期数据；Table 2 的 L04–L10 事件窗口仍为占位符（“Date per the rulebook”），在数据解锁前必须以新版本键补齐 10 项事件清单。",
+ "source_anchor": {
+  "path": "sources/POST-BAYESIAN-O-P-2027-01-02.md",
+  "line": 11,
+  "quote": "The rulebook is numbered P-R-1.0, and its freeze date is 1 January 2027. The frozen",
+  "source_frozen_at": "2027-01-02T16:52:03+08:00",
+  "pdf_path": "post-bayesian-corpus/attachments/ATT-20.pdf",
+  "pdf_sha256": "dc89308ea43f895957ea989f512c22901b12494ddfbde2b5c6749ff466c1d732",
+  "text_track": "post-bayesian-corpus/attachments/text/ATT-20.md",
+  "pdf_equivalent_anchor": "post-bayesian-corpus/attachments/text/ATT-20.md@9b25e15c1341830069adcb6cfe500bd1b3dc7a34:\"The rulebook is numbered P-R-1.0, and its freeze date is 1 January 2027.\"",
+  "pdf_page": 3,
+  "note": "source excerpt in sources/POST-BAYESIAN-O-P-2027-01-02.md is copied verbatim from ATT-20 text/PDF; P reports no empirical results; Table 2 lists L01-L03 dates and L04-L10 placeholders; event-list incompleteness is carried as a debt, not repaired silently."
+ },
+ "frozen_window": {
+  "observation_window": "10 preregistered structural-break event windows under frozen rule P-R-1.0; test-period data not read at registration; L04-L10 event dates are placeholders and must be fixed under a new version key before unblinding",
+  "registered_at": "2027-01-02T16:52:03+08:00",
+  "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2027-01-02T16:52:03+08:00",
+  "data_release_status": "AWAITING_DATA"
+ },
+ "threshold": {
+  "sigma_threshold": 5.0,
+  "definition": "primary binary predicate from P-R-1.0: X = number of the 10 preregistered event windows in which tau exceeds the 97.5 percentile and VIX is below the 90th percentile within a 72-hour window; X >= 9 => PASS/SURVIVED; X = 8 => indeterminate (independent-sample recheck required); X <= 7 => FALSIFIED. Exact one-sided binomial tail probabilities are 11/1024, 56/1024 and at least 176/1024. Five sigma is the court booking convention, not the paper threshold; no threshold recompute script or test data exist at registration. | pending: event table L04-L10 placeholders must be fixed under a new version key before unblinding",
+  "recompute_script": "pending: no post-Bayesian P test-period data or threshold receipt yet"
+ },
+ "probe": {
+  "channel": "external-literature-watch",
+  "mission": "Post-Bayesian P preregistered topological adjudication of market structural breaks under frozen rulebook P-R-1.0",
+  "probe_status": "AWAITING_DATA",
+  "data_source": "future test-period daily return series, covariance windows and official VIX series under the frozen P-R-1.0 event list; no test-period data read at registration"
+ },
+ "verdict_state": "AWAITING_DATA",
+ "registration_class": "PREREGISTERED",
+ "evidence_tier": "L1",
+ "post_hoc_reason": "",
+ "refutation_shape": [
+  "X >= 9 of 10 under the frozen event list => PASS/SURVIVED receipt, not universal proof",
+  "X = 8 => indeterminate; independent-sample recheck required, no verdict",
+  "X <= 7 => FALSIFIED (death certificate)",
+  "any event date, threshold, or event-list change after seeing test data, or L04-L10 left unfixed before unblinding => NO CERTIFICATE / REVERSAL"
+ ],
+ "backend_declaration": {
+  "python": "3.12.7",
+  "seed": 20270102
+ },
+ "protocol_slots": {
+  "threshold_recompute_receipt": false,
+  "probe_watch": false,
+  "external_recompute": false,
+  "pdf_equivalent_anchor": true
+ },
+ "history": [
+  {
+   "timestamp": "2027-01-02T16:52:03+08:00",
+   "event": "preregistered",
+   "actor": "registrar",
+   "note": "post-bayesian-corpus PB-14 / ATT-20@9b25e15; P-R-1.0 rulebook frozen 2027-01-01, no empirical results; debt: Table 2 L04-L10 event windows are placeholders, to be fixed under a new version key before unblinding."
   },
-  "frozen_window": {
-    "observation_window": "10 preregistered structural-break event windows under frozen rule P-R-1.0; test-period data not read at registration; L04-L10 event dates are placeholders and must be fixed under a new version key before unblinding",
-    "registered_at": "2027-01-02T16:52:03+08:00",
-    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2027-01-02T16:52:03+08:00",
-    "data_release_status": "AWAITING_DATA"
-  },
-  "threshold": {
-    "sigma_threshold": 5.0,
-    "definition": "primary binary predicate from P-R-1.0: X = number of the 10 preregistered event windows in which tau exceeds the 97.5 percentile and VIX is below the 90th percentile within a 72-hour window; X >= 9 => PASS/SURVIVED; X = 8 => indeterminate (independent-sample recheck required); X <= 7 => FALSIFIED. Exact one-sided binomial tail probabilities are 11/1024, 56/1024 and at least 176/1024. Five sigma is the court booking convention, not the paper threshold; no threshold recompute script or test data exist at registration. | pending: event table L04-L10 placeholders must be fixed under a new version key before unblinding",
-    "recompute_script": "pending: no post-Bayesian P test-period data or threshold receipt yet"
-  },
-  "probe": {
-    "channel": "external-literature-watch",
-    "mission": "Post-Bayesian P preregistered topological adjudication of market structural breaks under frozen rulebook P-R-1.0",
-    "probe_status": "AWAITING_DATA",
-    "data_source": "future test-period daily return series, covariance windows and official VIX series under the frozen P-R-1.0 event list; no test-period data read at registration"
-  },
-  "verdict_state": "AWAITING_DATA",
-  "registration_class": "PREREGISTERED",
-  "evidence_tier": "L1",
-  "post_hoc_reason": "",
-  "refutation_shape": [
-    "X >= 9 of 10 under the frozen event list => PASS/SURVIVED receipt, not universal proof",
-    "X = 8 => indeterminate; independent-sample recheck required, no verdict",
-    "X <= 7 => FALSIFIED (death certificate)",
-    "any event date, threshold, or event-list change after seeing test data, or L04-L10 left unfixed before unblinding => NO CERTIFICATE / REVERSAL"
-  ],
-  "backend_declaration": {
-    "python": "3.12.7",
-    "seed": 20270102
-  },
-  "protocol_slots": {
-    "threshold_recompute_receipt": false,
-    "probe_watch": false,
-    "external_recompute": false,
-    "pdf_equivalent_anchor": true
-  },
-  "history": [
-    {
-      "timestamp": "2027-01-02T16:52:03+08:00",
-      "event": "preregistered",
-      "actor": "registrar",
-      "note": "post-bayesian-corpus PB-14 / ATT-20@9b25e15; P-R-1.0 rulebook frozen 2027-01-01, no empirical results; debt: Table 2 L04-L10 event windows are placeholders, to be fixed under a new version key before unblinding."
-    },
-    {
-      "timestamp": "2027-01-02T16:52:03+08:00",
-      "event": "state_transition",
-      "from": "PREREGISTERED",
-      "to": "AWAITING_DATA",
-      "actor": "registrar"
-    }
-  ]
+  {
+   "timestamp": "2027-01-02T16:52:03+08:00",
+   "event": "state_transition",
+   "from": "PREREGISTERED",
+   "to": "AWAITING_DATA",
+   "actor": "registrar"
+  }
+ ],
+ "preregistration_completeness": {
+  "schema": "fal-preregistration-completeness/v1",
+  "status": "INCOMPLETE_OBJECT_LIST",
+  "numeric_threshold_frozen": true,
+  "object_list_frozen": false,
+  "object_count_declared": 10,
+  "object_count_frozen": 3,
+  "unblinding_blocked": true,
+  "notes": "P-R-1.0 freezes the X>=9 / X=8 / X<=7 predicate over a 10-event frame; Table 2 fixes dates for L01-L03 and leaves L04-L10 as Date per the rulebook placeholders. Unblinding requires a new version key with all 10 event dates frozen."
+ }
 }
