@@ -1,0 +1,38 @@
+name: falsification-gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  falsification-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Checker preregistration-completeness selftest
+        run: python checker/check_fal_v04.py --selftest
+
+      - name: Poison fixture must be rejected
+        run: |
+          if python checker/check_fal_v04.py --poison; then
+            echo "::error::poison fixture was accepted; the gate must catch it"
+            exit 1
+          fi
+          echo "POISON REJECTED AS EXPECTED"
+
+      - name: Full ledger scan (v0.4 docs + all rows)
+        run: python checker/check_fal_v04.py --base .
+
+      - name: Lifecycle analysis selftest and readout check
+        run: |
+          python tools/lifecycle_analysis.py --selftest
+          python tools/lifecycle_analysis.py --root . --check
