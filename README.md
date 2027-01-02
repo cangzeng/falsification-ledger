@@ -37,6 +37,7 @@ Preregistered empirical prophecies court. Nature is the opposing counsel. Window
 `FAL-0036` 的完备性分型为 `DESIGN_ONLY`（无数值阈值、`unblinding_blocked=true`），`FAL-0037` 为 `INCOMPLETE_OBJECT_LIST`（数值阈值已冻结，10 项事件清单仅冻结 3 项，`unblinding_blocked=true`）。
 最新检查器：`python checker/check_fal_v04.py`（`--poison` 应被拒；`--selftest` 覆盖预注册完备性与占位符扫描 10 例）；v0.3 仍保留兼容。
 生命周期闭类/出口读数：`python tools/lifecycle_analysis.py --root . --check` → `data/lifecycle-analysis.json`；报告 37/37 停在 `AWAITING_DATA`、观测出口 0、无图结构非终态闭类，anytime-valid 证据账触发判定 `INACTIVE`（遗留 `FAL-0004` 为 POST_HOC/DATA_SEEN，已单列）。详见 `docs/LIFECYCLE-CLOSED-CLASS-2027-01-02.md`。
+CI：`.github/workflows/falsification-gate.yml` 在 push 到 main、pull_request 与手动触发时运行 `check_fal_v04.py --selftest`、`--poison`（必须被拒）、全册 `--base .` 扫描，以及 `lifecycle_analysis.py --selftest` 与 `--check`。
 
 > `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 37 张都只能得 0。
 
