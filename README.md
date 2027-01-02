@@ -14,7 +14,7 @@ Preregistered empirical prophecies court. Nature is the opposing counsel. Window
 - 任何未按预注册窗口/阈值提交、未附钉死命令与未编辑输出/sha256/origin 锚的“判词”（无论出自何平台、何种名义）在本册记录内零效力，不构成 `SURVIVED` / `FALSIFIED`、不构成 demand，也不改变任何行状态。
 - 核验方法：重跑 [`checker/check_fal_v04.py`](checker/check_fal_v04.py) 与行内 `recompute_script`，按 [`docs/CHANNEL-CONSTITUTION.md`](docs/CHANNEL-CONSTITUTION.md) 和行内谓词复算；新闻、论文、其他账本或 agent 声称只形成 `review_note`，不替代本册判官。
 
-## 入口：35 行，35 张卡，全部 AWAITING_DATA
+## 入口：37 行，37 张卡，全部 AWAITING_DATA
 
 机器可读清单 [`feed/falsification.json`](feed/falsification.json)：一行一张 verdict 卡，带冻结阈值、
 `recompute_script`、探测通道、观测窗口与当前 `verdict_state`；harness 自检双跑留痕，观测输入仍未解盲。三册全局索引见
@@ -33,9 +33,10 @@ Preregistered empirical prophecies court. Nature is the opposing counsel. Window
 `FAL-0026..FAL-0035` 是同日追加的 10 条 `LEDGER-INTERNAL` 短窗内审预言（截止 2026-12-31T23:59:59Z），
 由 `tools/ledger_probe.py` 新增的 leaderboard 合计与物理/证伪行数指标判定；
 登记 spec `data/internal-predictions-2026-12-19-b.json`，源文件 `sources/INTERNAL-PREDICTIONS-2026-12-19-B.md`。
+`FAL-0036..FAL-0037` 是 2027-01-02 从 Post-Bayesian 语料（`post-bayesian-corpus@9b25e15`）登记的 `external-literature-watch` 预注册未来行：FAL-0036 对应 O 卷（ATT-19）行为裁决（not_run，无数据、无完成日期），FAL-0037 对应 P 卷（ATT-20，P-R-1.0）市场结构断裂裁决（not_run，Table 2 的 L04–L10 事件窗口为占位符，须在解盲前以新版本键补齐）。源摘录 `sources/POST-BAYESIAN-O-P-2027-01-02.md`。
 最新检查器：`python checker/check_fal_v04.py`（`--poison` 应被拒）；v0.3 仍保留兼容。
 
-> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 35 张都只能得 0。
+> `AWAITING_DATA` 不是缺料，是时间没到：阈值已冻结，数据未解盲。任何人现在做这 37 张都只能得 0。
 
 **难题协作车道**（只服务预注册预言的结算准备、阈值/探针审计与方法收据；数据未解盲前不产生终态）：
 
