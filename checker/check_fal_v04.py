@@ -7,14 +7,19 @@ Extends v0.2 without loosening the constitution:
   and external-literature-watch (legacy FAL-0012/0013 text-track rows);
 - LEDGER-INTERNAL rows must pin tools/ledger_probe.py@HEAD and declare probe metric/comparator/target;
 - anchors with line=null are accepted only when pdf_equivalent_anchor is present and
-  protocol_slots.pdf_equivalent_anchor is true (legacy text-track rows).
+  protocol_slots.pdf_equivalent_anchor is true (legacy text-track rows);
+- preregistration_completeness gate: past the effective cutoff a PREREGISTERED row must
+  declare numeric_threshold_frozen, object_list_frozen, counts, unblinding_blocked, and a
+  status; placeholders in the frozen fields are scanned and block FULLY_FROZEN claims.
 
 Exit 0 accept / exit 1 reject. Stdlib only.
 """
 import argparse
+import datetime
 import glob
 import json
 import os
+import re
 import sys
 
 STATES = ("PREREGISTERED", "AWAITING_DATA", "ADJUDICATING", "SURVIVED", "FALSIFIED")
@@ -25,6 +30,17 @@ FREEZE = "2026-12-05T21:06:00+08:00"
 INTERNAL_FREEZE = "2026-12-19T06:00:00Z"
 EXTERNAL_FREEZE = "2026-12-19T08:00:00Z"
 CHANNELS = ("CMB", "21cm", "GW", "TASKFLOW", "LEDGER-INTERNAL", "external-literature-watch", "external-evidence-watch")
+PREREG_SCHEMA = "fal-preregistration-completeness/v1"
+PREREG_STATUSES = ("FULLY_FROZEN", "INCOMPLETE_OBJECT_LIST", "DESIGN_ONLY")
+PREREG_EFFECTIVE = "2027-01-03T00:00:00+08:00"
+PLACEHOLDER_PATTERNS = (
+    ("date per the rulebook", re.compile(r"date\s+per\s+the\s+rulebook", re.I)),
+    ("placeholder", re.compile(r"placeholder", re.I)),
+    ("占位符", re.compile(r"占位符")),
+    ("tbd", re.compile(r"\btbd\b", re.I)),
+    ("todo", re.compile(r"\btodo\b", re.I)),
+    ("待补", re.compile(r"待补")),
+)
 
 
 def fail(msg):
@@ -116,6 +132,110 @@ def constitution(rid, r):
         fail(rid + ": external-evidence-watch row registered before its selection file was frozen")
 
 
+def _parse_ts(value):
+    if not value:
+        return None
+    try:
+        return datetime.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def _scan_placeholders(obj, path=""):
+    """Return deterministic placeholder hits in the frozen fields of a row."""
+    hits = []
+    if isinstance(obj, str):
+        for label, rx in PLACEHOLDER_PATTERNS:
+            if rx.search(obj):
+                hits.append({"field": path, "marker": label})
+    elif isinstance(obj, dict):
+        for k in sorted(obj):
+            if path == "" and k not in ("frozen_window", "threshold", "probe"):
+                continue
+            if path in ("frozen_window", "threshold", "probe") and k in ("recompute_script", "backend_declaration"):
+                # scripts and pinnings are checked elsewhere; scanner targets human-readable freeze fields
+                if path != "frozen_window":
+                    continue
+            hits.extend(_scan_placeholders(obj[k], k if path == "" else path + "." + k))
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            hits.extend(_scan_placeholders(v, "%s[%d]" % (path, i)))
+    return hits
+
+
+def preregistration_completeness_errors(rid, r):
+    """Validate the preregistration completeness metadata when present or required."""
+    errors = []
+    block = r.get("preregistration_completeness")
+    reg_raw = (r.get("frozen_window") or {}).get("registered_at")
+    reg_ts = _parse_ts(reg_raw)
+    eff_ts = _parse_ts(PREREG_EFFECTIVE)
+    required = (r.get("registration_class") == "PREREGISTERED" and
+                reg_ts is not None and eff_ts is not None and reg_ts >= eff_ts)
+    if block is None:
+        if required:
+            errors.append(rid + ": preregistration_completeness missing for PREREGISTERED row at/after " + PREREG_EFFECTIVE)
+        return errors
+    if not isinstance(block, dict):
+        return [rid + ": preregistration_completeness must be an object"]
+    if block.get("schema") != PREREG_SCHEMA:
+        errors.append(rid + ": preregistration_completeness.schema must be " + PREREG_SCHEMA)
+    status = block.get("status")
+    if status not in PREREG_STATUSES:
+        errors.append(rid + ": preregistration_completeness.status illegal " + repr(status))
+    for k in ("numeric_threshold_frozen", "object_list_frozen", "unblinding_blocked"):
+        if not isinstance(block.get(k), bool):
+            errors.append(rid + ": preregistration_completeness.%s must be bool" % k)
+    counts = {}
+    for k in ("object_count_declared", "object_count_frozen"):
+        v = block.get(k)
+        if v is not None and (not isinstance(v, int) or isinstance(v, bool) or v < 0):
+            errors.append(rid + ": preregistration_completeness.%s must be a non-negative integer or null" % k)
+        counts[k] = v
+    hits = _scan_placeholders(r)
+    if hits and status == "FULLY_FROZEN":
+        errors.append(rid + ": FULLY_FROZEN contradicts placeholder scan hits: " +
+                      ", ".join(sorted({h["field"] + ":" + h["marker"] for h in hits})))
+    numeric = block.get("numeric_threshold_frozen")
+    obj_frozen = block.get("object_list_frozen")
+    blocked = block.get("unblinding_blocked")
+    declared = counts.get("object_count_declared")
+    frozen = counts.get("object_count_frozen")
+    if isinstance(declared, int) and isinstance(frozen, int) and frozen > declared:
+        errors.append(rid + ": object_count_frozen cannot exceed object_count_declared")
+    if status == "FULLY_FROZEN":
+        if numeric is not True or obj_frozen is not True:
+            errors.append(rid + ": FULLY_FROZEN requires numeric_threshold_frozen=true and object_list_frozen=true")
+        if blocked is not False:
+            errors.append(rid + ": FULLY_FROZEN requires unblinding_blocked=false")
+        if not (isinstance(declared, int) and declared > 0 and frozen == declared):
+            errors.append(rid + ": FULLY_FROZEN requires positive declared count equal to frozen count")
+    elif status == "DESIGN_ONLY":
+        if numeric is True and obj_frozen is True:
+            errors.append(rid + ": DESIGN_ONLY cannot claim both numeric threshold and object list frozen")
+        if blocked is not True:
+            errors.append(rid + ": DESIGN_ONLY requires unblinding_blocked=true")
+    elif status == "INCOMPLETE_OBJECT_LIST":
+        if numeric is not True:
+            errors.append(rid + ": INCOMPLETE_OBJECT_LIST requires numeric_threshold_frozen=true")
+        if obj_frozen is not False:
+            errors.append(rid + ": INCOMPLETE_OBJECT_LIST requires object_list_frozen=false")
+        if not (isinstance(declared, int) and declared > 0 and isinstance(frozen, int) and 0 <= frozen < declared):
+            errors.append(rid + ": INCOMPLETE_OBJECT_LIST requires 0 <= frozen < declared")
+        if blocked is not True:
+            errors.append(rid + ": INCOMPLETE_OBJECT_LIST requires unblinding_blocked=true")
+        if not hits:
+            errors.append(rid + ": INCOMPLETE_OBJECT_LIST requires a placeholder scan hit in frozen fields")
+    if (numeric is not True or obj_frozen is not True) and blocked is not True:
+        errors.append(rid + ": non-frozen numeric/object field requires unblinding_blocked=true")
+    return errors
+
+
+def preregistration_completeness(rid, r):
+    for err in preregistration_completeness_errors(rid, r):
+        fail(err)
+
+
 def row_gate(rid, r):
     if not rid.startswith("FAL-") or not rid[4:].isdigit():
         fail(rid + ": falsification court requires FAL-#### ids")
@@ -185,6 +305,7 @@ def row_gate(rid, r):
             fail(rid + ": protocol_slots.%s missing or not bool" % k)
     state_machine(rid, r)
     constitution(rid, r)
+    preregistration_completeness(rid, r)
 
 
 def docs_gate(base):
@@ -232,12 +353,84 @@ def scoreboard(rows):
     print("VERDICT STATES", json.dumps(counts, ensure_ascii=False, sort_keys=True))
 
 
+def selftest():
+    cases = []
+
+    def check_case(name, cond):
+        cases.append((name, bool(cond)))
+
+    def row(registered="2027-01-02T16:52:03+08:00", block=None, observation="ten structural-break event windows"):
+        r = {
+            "registration_class": "PREREGISTERED",
+            "frozen_window": {"registered_at": registered, "observation_window": observation},
+            "threshold": {"definition": "frozen binary predicate"},
+            "probe": {"channel": "external-literature-watch", "mission": "fixture"},
+        }
+        if block is not None:
+            r["preregistration_completeness"] = block
+        return r
+
+    full = {
+        "schema": PREREG_SCHEMA, "status": "FULLY_FROZEN",
+        "numeric_threshold_frozen": True, "object_list_frozen": True,
+        "object_count_declared": 5, "object_count_frozen": 5,
+        "unblinding_blocked": False,
+    }
+    design = {
+        "schema": PREREG_SCHEMA, "status": "DESIGN_ONLY",
+        "numeric_threshold_frozen": False, "object_list_frozen": False,
+        "object_count_declared": 0, "object_count_frozen": 0,
+        "unblinding_blocked": True,
+    }
+    incomplete = {
+        "schema": PREREG_SCHEMA, "status": "INCOMPLETE_OBJECT_LIST",
+        "numeric_threshold_frozen": True, "object_list_frozen": False,
+        "object_count_declared": 10, "object_count_frozen": 3,
+        "unblinding_blocked": True,
+    }
+    check_case("FULLY_FROZEN clean row passes",
+               not preregistration_completeness_errors("FAL-X", row(block=full)))
+    check_case("FULLY_FROZEN with placeholder text rejected",
+               bool(preregistration_completeness_errors(
+                   "FAL-X", row(block=full, observation="L04-L10 Date per the rulebook"))))
+    check_case("future PREREGISTERED without block rejected",
+               bool(preregistration_completeness_errors(
+                   "FAL-X", row(registered="2027-01-04T00:00:00+08:00"))))
+    check_case("legacy pre-cutoff PREREGISTERED without block allowed",
+               not preregistration_completeness_errors(
+                   "FAL-X", row(registered="2026-12-20T00:00:00+08:00")))
+    check_case("DESIGN_ONLY blocked row passes",
+               not preregistration_completeness_errors("FAL-X", row(block=design)))
+    bad_design = dict(design, unblinding_blocked=False)
+    check_case("DESIGN_ONLY with unblinding_blocked=false rejected",
+               bool(preregistration_completeness_errors("FAL-X", row(block=bad_design))))
+    check_case("INCOMPLETE_OBJECT_LIST with placeholder pass",
+               not preregistration_completeness_errors(
+                   "FAL-X", row(block=incomplete, observation="L04-L10 placeholders remain")))
+    check_case("INCOMPLETE_OBJECT_LIST without placeholder scan hit rejected",
+               bool(preregistration_completeness_errors("FAL-X", row(block=incomplete))))
+    bad_full = dict(full, numeric_threshold_frozen=False)
+    check_case("FULLY_FROZEN with numeric=false rejected",
+               bool(preregistration_completeness_errors("FAL-X", row(block=bad_full))))
+    bad_count = dict(full, object_count_frozen=6)
+    check_case("FULLY_FROZEN with count mismatch rejected",
+               bool(preregistration_completeness_errors("FAL-X", row(block=bad_count))))
+    bad = [n for n, ok in cases if not ok]
+    for n, ok in cases:
+        print("  %s %s" % ("PASS" if ok else "FAIL", n))
+    print("SELFTEST %s %d/%d" % ("OK" if not bad else "FAIL", len(cases) - len(bad), len(cases)))
+    return 0 if not bad else 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     ap.add_argument("--rows")
     ap.add_argument("--poison", action="store_true", help="inject a post-hoc row wearing PREREGISTERED evidence; must be CAUGHT")
+    ap.add_argument("--selftest", action="store_true", help="run preregistration-completeness fixture cases")
     a = ap.parse_args()
+    if a.selftest:
+        return selftest()
     base = a.base
     rows_dir = a.rows or os.path.join(base, "rows")
     docs_gate(base)

@@ -1,68 +1,78 @@
 {
-  "prophecy_id": "FAL-0036",
-  "prophecy_statement": "Post-Bayesian O（ATT-19，not_run）：预注册行为裁决框架在观察数据前固定了顺序效应的代数判据（T1：AB(x)=BA(x) 对所有 x）。未来独立预注册行为实验若定位到状态 x 使 AB(x)≠BA(x)，且顺序差异在控制权重差异后仍存在，则记为 SURVIVED；若完成的预注册实验只发现可由权重差异解释的顺序效应，或找不到任何这样的定位状态，则非交换行为预测 FALSIFIED。登记时无论文数据、无实验完成时间，状态 AWAITING_DATA。",
-  "source_anchor": {
-    "path": "sources/POST-BAYESIAN-O-P-2027-01-02.md",
-    "line": 7,
-    "quote": "adjudication is preregistered but not yet executed: the behavioral predictions are",
-    "source_frozen_at": "2027-01-02T16:52:03+08:00",
-    "pdf_path": "post-bayesian-corpus/attachments/ATT-19.pdf",
-    "pdf_sha256": "76aa6d3efc1ba428f2f6739da6155c12af119936af657850b46c3f9106360083",
-    "text_track": "post-bayesian-corpus/attachments/text/ATT-19.md",
-    "pdf_equivalent_anchor": "post-bayesian-corpus/attachments/text/ATT-19.md@9b25e15c1341830069adcb6cfe500bd1b3dc7a34:\"adjudication is preregistered but not yet executed\"",
-    "pdf_page": 1,
-    "note": "source excerpt in sources/POST-BAYESIAN-O-P-2027-01-02.md is copied verbatim from ATT-19 text/PDF; O reports no behavioral outcome data; this is a preregistered-future row, not an observation."
+ "prophecy_id": "FAL-0036",
+ "prophecy_statement": "Post-Bayesian O（ATT-19，not_run）：预注册行为裁决框架在观察数据前固定了顺序效应的代数判据（T1：AB(x)=BA(x) 对所有 x）。未来独立预注册行为实验若定位到状态 x 使 AB(x)≠BA(x)，且顺序差异在控制权重差异后仍存在，则记为 SURVIVED；若完成的预注册实验只发现可由权重差异解释的顺序效应，或找不到任何这样的定位状态，则非交换行为预测 FALSIFIED。登记时无论文数据、无实验完成时间，状态 AWAITING_DATA。",
+ "source_anchor": {
+  "path": "sources/POST-BAYESIAN-O-P-2027-01-02.md",
+  "line": 7,
+  "quote": "adjudication is preregistered but not yet executed: the behavioral predictions are",
+  "source_frozen_at": "2027-01-02T16:52:03+08:00",
+  "pdf_path": "post-bayesian-corpus/attachments/ATT-19.pdf",
+  "pdf_sha256": "76aa6d3efc1ba428f2f6739da6155c12af119936af657850b46c3f9106360083",
+  "text_track": "post-bayesian-corpus/attachments/text/ATT-19.md",
+  "pdf_equivalent_anchor": "post-bayesian-corpus/attachments/text/ATT-19.md@9b25e15c1341830069adcb6cfe500bd1b3dc7a34:\"adjudication is preregistered but not yet executed\"",
+  "pdf_page": 1,
+  "note": "source excerpt in sources/POST-BAYESIAN-O-P-2027-01-02.md is copied verbatim from ATT-19 text/PDF; O reports no behavioral outcome data; this is a preregistered-future row, not an observation."
+ },
+ "frozen_window": {
+  "observation_window": "future independent preregistered behavioral test under Post-Bayesian O; no data collected and no completion date stated at registration",
+  "registered_at": "2027-01-02T16:52:03+08:00",
+  "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2027-01-02T16:52:03+08:00",
+  "data_release_status": "AWAITING_DATA"
+ },
+ "threshold": {
+  "sigma_threshold": 5.0,
+  "definition": "primary binary predicate: a future completed preregistered behavioral test reports a located state x with AB(x) != BA(x) and an order-effect difference that survives unequal-weight control. A located positive difference => SURVIVED receipt (not universal proof); only an order effect fully explained by unequal weights, or no located state, in a completed preregistered test => FALSIFIED. Five sigma is the court booking convention, not the paper threshold; O prints no numeric alpha and supplies no behavioral dataset. | pending: no post-Bayesian O threshold receipt yet",
+  "recompute_script": "pending: no post-Bayesian O behavioral data or threshold receipt yet"
+ },
+ "probe": {
+  "channel": "external-literature-watch",
+  "mission": "Post-Bayesian O behavioral adjudication of noncommutative cognitive dynamics (order effects, structural plasticity, Fano nonassociativity)",
+  "probe_status": "AWAITING_DATA",
+  "data_source": "future independent preregistered behavioral experiment; no behavioral outcome data exist at registration"
+ },
+ "verdict_state": "AWAITING_DATA",
+ "registration_class": "PREREGISTERED",
+ "evidence_tier": "L1",
+ "post_hoc_reason": "",
+ "refutation_shape": [
+  "a completed preregistered experiment locates x with AB(x) != BA(x) and order difference surviving unequal-weight control => SURVIVED receipt, not proof of the framework",
+  "a completed preregistered experiment reports only order effects fully explained by unequal weights, or finds no located state with AB(x) != BA(x) => FALSIFIED at the registered reading",
+  "no completed preregistered experiment at reading time => AWAITING_DATA, no verdict",
+  "the design, state x, or stopping rule chosen after observing outcomes => REVERSAL"
+ ],
+ "backend_declaration": {
+  "python": "3.12.7",
+  "seed": 20270102
+ },
+ "protocol_slots": {
+  "threshold_recompute_receipt": false,
+  "probe_watch": false,
+  "external_recompute": false,
+  "pdf_equivalent_anchor": true
+ },
+ "history": [
+  {
+   "timestamp": "2027-01-02T16:52:03+08:00",
+   "event": "preregistered",
+   "actor": "registrar",
+   "note": "post-bayesian-corpus PB-13 / ATT-19@9b25e15; source says adjudication preregistered but not yet executed, no behavioral outcome data; no future completion date fabricated."
   },
-  "frozen_window": {
-    "observation_window": "future independent preregistered behavioral test under Post-Bayesian O; no data collected and no completion date stated at registration",
-    "registered_at": "2027-01-02T16:52:03+08:00",
-    "data_unblinding_at": "FUTURE_UNOBSERVED_AS_OF_2027-01-02T16:52:03+08:00",
-    "data_release_status": "AWAITING_DATA"
-  },
-  "threshold": {
-    "sigma_threshold": 5.0,
-    "definition": "primary binary predicate: a future completed preregistered behavioral test reports a located state x with AB(x) != BA(x) and an order-effect difference that survives unequal-weight control. A located positive difference => SURVIVED receipt (not universal proof); only an order effect fully explained by unequal weights, or no located state, in a completed preregistered test => FALSIFIED. Five sigma is the court booking convention, not the paper threshold; O prints no numeric alpha and supplies no behavioral dataset. | pending: no post-Bayesian O threshold receipt yet",
-    "recompute_script": "pending: no post-Bayesian O behavioral data or threshold receipt yet"
-  },
-  "probe": {
-    "channel": "external-literature-watch",
-    "mission": "Post-Bayesian O behavioral adjudication of noncommutative cognitive dynamics (order effects, structural plasticity, Fano nonassociativity)",
-    "probe_status": "AWAITING_DATA",
-    "data_source": "future independent preregistered behavioral experiment; no behavioral outcome data exist at registration"
-  },
-  "verdict_state": "AWAITING_DATA",
-  "registration_class": "PREREGISTERED",
-  "evidence_tier": "L1",
-  "post_hoc_reason": "",
-  "refutation_shape": [
-    "a completed preregistered experiment locates x with AB(x) != BA(x) and order difference surviving unequal-weight control => SURVIVED receipt, not proof of the framework",
-    "a completed preregistered experiment reports only order effects fully explained by unequal weights, or finds no located state with AB(x) != BA(x) => FALSIFIED at the registered reading",
-    "no completed preregistered experiment at reading time => AWAITING_DATA, no verdict",
-    "the design, state x, or stopping rule chosen after observing outcomes => REVERSAL"
-  ],
-  "backend_declaration": {
-    "python": "3.12.7",
-    "seed": 20270102
-  },
-  "protocol_slots": {
-    "threshold_recompute_receipt": false,
-    "probe_watch": false,
-    "external_recompute": false,
-    "pdf_equivalent_anchor": true
-  },
-  "history": [
-    {
-      "timestamp": "2027-01-02T16:52:03+08:00",
-      "event": "preregistered",
-      "actor": "registrar",
-      "note": "post-bayesian-corpus PB-13 / ATT-19@9b25e15; source says adjudication preregistered but not yet executed, no behavioral outcome data; no future completion date fabricated."
-    },
-    {
-      "timestamp": "2027-01-02T16:52:03+08:00",
-      "event": "state_transition",
-      "from": "PREREGISTERED",
-      "to": "AWAITING_DATA",
-      "actor": "registrar"
-    }
-  ]
+  {
+   "timestamp": "2027-01-02T16:52:03+08:00",
+   "event": "state_transition",
+   "from": "PREREGISTERED",
+   "to": "AWAITING_DATA",
+   "actor": "registrar"
+  }
+ ],
+ "preregistration_completeness": {
+  "schema": "fal-preregistration-completeness/v1",
+  "status": "DESIGN_ONLY",
+  "numeric_threshold_frozen": false,
+  "object_list_frozen": false,
+  "object_count_declared": 0,
+  "object_count_frozen": 0,
+  "unblinding_blocked": true,
+  "notes": "O states a qualitative order-effect adjudication and prints no numeric alpha or frozen event list; no test-ready numeric predicate exists at registration, so unblinding is blocked until a threshold receipt is frozen."
+ }
 }
